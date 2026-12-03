@@ -1,0 +1,5 @@
+AK3 xxxYYYY|xyxYXY AK3
+P1 XyyxYYY|YxxyXXX P1
+P2 XyyxYYY|XyxxyXX P2
+C3 xxyXy|xyyyyyxYY C3
+C4 xxxxyXy|xyyyxYY C4

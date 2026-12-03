@@ -1,0 +1,239 @@
+{
+"start": [
+"xxyxyxY",
+"xxYYxyyy"
+],
+"segments": [
+{
+"A": [
+"xxyxyxY",
+"xxYYxyyy"
+],
+"moves": [],
+"B": [
+"xxyxyxY",
+"xxYYxyyy"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyxyxY",
+"xxYYxyyy"
+],
+"moves": [
+11,
+11,
+12,
+12,
+11,
+13,
+4,
+13
+],
+"B": [
+"xxyxyxY",
+"yxxYYxyxxyxyx"
+],
+"phi": {
+"x": "X",
+"y": "yx"
+}
+},
+{
+"A": [
+"xxyxYY",
+"xxYYYxYxyxy"
+],
+"moves": [
+9,
+9,
+6,
+5,
+11,
+7,
+8,
+8
+],
+"B": [
+"xxyxYY",
+"xYYYxYxyXyy"
+],
+"phi": {
+"x": "YX",
+"y": "X"
+}
+},
+{
+"A": [
+"xxyxyXy",
+"xxYxyyXXy"
+],
+"moves": [
+5,
+11,
+11
+],
+"B": [
+"xxyxyXy",
+"YxyyXYXY"
+],
+"phi": {
+"x": "XY",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyxYXY",
+"xxYYXyy"
+],
+"moves": [
+9,
+7,
+9,
+6,
+5,
+11,
+7,
+8,
+6,
+8
+],
+"B": [
+"xxyxYXY",
+"xYYXyXXyxy"
+],
+"phi": {
+"x": "x",
+"y": "yX"
+}
+},
+{
+"A": [
+"xxyxYY",
+"xxxYxyXyXYY"
+],
+"moves": [
+11,
+11,
+11,
+12,
+11,
+13,
+10,
+7,
+7,
+9,
+7,
+8,
+4,
+13,
+10,
+12,
+9,
+6,
+8,
+6,
+6
+],
+"B": [
+"xxyxYY",
+"YxxxYxyXYxx"
+],
+"phi": {
+"x": "y",
+"y": "Xyy"
+}
+},
+{
+"A": [
+"xxyxyXY",
+"xyyXyxYY"
+],
+"moves": [
+11,
+13,
+4,
+13
+],
+"B": [
+"xxyxyXY",
+"XyxYYxyxxyxyX"
+],
+"phi": {
+"x": "X",
+"y": "yx"
+}
+},
+{
+"A": [
+"xxyXYY",
+"xxxyXYXYXyXyy"
+],
+"moves": [
+9,
+9,
+7,
+8,
+6,
+5,
+11,
+7,
+9,
+6,
+8,
+8
+],
+"B": [
+"xxyXYY",
+"xxyXYXYXyXyyXyyxY"
+],
+"phi": {
+"x": "y",
+"y": "x"
+}
+},
+{
+"A": [
+"xxyXYY",
+"xxyXyyxYXYXYxYxxY"
+],
+"moves": [
+11,
+11,
+13,
+10,
+2,
+7,
+8,
+6,
+11,
+12,
+10,
+10
+],
+"B": [
+"YxYxxYx",
+"xxyXyyxYXYXYxYxxY"
+],
+"phi": {
+"x": "y",
+"y": "Xy"
+}
+}
+],
+"end": [
+"xxxy",
+"xxyxyyXXyXyxYYxYY"
+],
+"kind": "TRIVIAL",
+"primitive_relator": 0,
+"theta": {
+"x": "xY",
+"y": "yyXyX"
+}
+}

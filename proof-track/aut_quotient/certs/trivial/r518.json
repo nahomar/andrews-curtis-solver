@@ -1,0 +1,296 @@
+{
+"start": [
+"xxyxyxY",
+"xxyXXYYXy"
+],
+"segments": [
+{
+"A": [
+"xxyxyxY",
+"xxyXXYYXy"
+],
+"moves": [],
+"B": [
+"xxyxyxY",
+"xxyXXYYXy"
+],
+"phi": {
+"x": "X",
+"y": "yx"
+}
+},
+{
+"A": [
+"xxyxYY",
+"xxYXYxyXy"
+],
+"moves": [
+9,
+9,
+6,
+5,
+11,
+7,
+8,
+8
+],
+"B": [
+"xxyxYY",
+"xYXYxyXXXyy"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyxYY",
+"xxxYXyxyXYY"
+],
+"moves": [
+11,
+11,
+11,
+12,
+10,
+13,
+11,
+7,
+7,
+9,
+7,
+8,
+4,
+13,
+10,
+12,
+9,
+6,
+8,
+6,
+6
+],
+"B": [
+"xxyxYY",
+"YxxxYXyxYxx"
+],
+"phi": {
+"x": "y",
+"y": "Xyy"
+}
+},
+{
+"A": [
+"xxyxYXy",
+"xyyXyxYY"
+],
+"moves": [
+7,
+7,
+9,
+7,
+8,
+6,
+4,
+11,
+13,
+7,
+9,
+6,
+8,
+6,
+6
+],
+"B": [
+"xxyxYXy",
+"yXyxYxxyx"
+],
+"phi": {
+"x": "X",
+"y": "Yx"
+}
+},
+{
+"A": [
+"xyxyXY",
+"xxYxyXXyy"
+],
+"moves": [
+11,
+11,
+12,
+11,
+13,
+10,
+7,
+4,
+10,
+13,
+6
+],
+"B": [
+"xyxyXY",
+"yxxYxyXyxyX"
+],
+"phi": {
+"x": "Y",
+"y": "xy"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxyyxYYXYxyy"
+],
+"moves": [
+11,
+11,
+4,
+13
+],
+"B": [
+"xxyXY",
+"yxYYXYxyyxxxxyX"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxxxyXyxYYXYxyy"
+],
+"moves": [
+11,
+11,
+11,
+11,
+4,
+13
+],
+"B": [
+"xxyXY",
+"XyxYYXYxyyxxxxxxyX"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxxxxxyXXyxYYXYxyy"
+],
+"moves": [
+11,
+11,
+11,
+11,
+11,
+11,
+13,
+7,
+7,
+4,
+10,
+10,
+13,
+11,
+12,
+12,
+10,
+6,
+6
+],
+"B": [
+"xxyXY",
+"Yxyyxxxxx"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxxxxYxyy"
+],
+"moves": [
+12,
+12,
+10,
+3,
+7,
+11,
+13,
+13
+],
+"B": [
+"xyXXXXXXYY",
+"xxxxxYxyy"
+],
+"phi": {
+"x": "x",
+"y": "Y"
+}
+},
+{
+"A": [
+"xxxxxyxYY",
+"xxxxxxyXYY"
+],
+"moves": [
+7,
+7,
+7,
+7,
+7,
+11,
+11,
+11,
+11,
+11,
+11,
+13,
+10,
+12,
+2,
+9,
+7,
+8,
+13,
+11,
+12,
+10,
+10,
+10,
+10,
+10,
+10
+],
+"B": [
+"YxxxxxYxxxxxx",
+"xxxxxxyXYY"
+],
+"phi": {
+"x": "Y",
+"y": "xYYYYY"
+}
+}
+],
+"end": [
+"xxy",
+"xyXyyyyyXYYYYYY"
+],
+"kind": "TRIVIAL",
+"primitive_relator": 0,
+"theta": {
+"x": "xY",
+"y": "yyX"
+}
+}

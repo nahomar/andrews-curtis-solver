@@ -1,0 +1,83 @@
+{
+"start": [
+"xxxYYYY",
+"xyxYXY"
+],
+"segments": [
+{
+"A": [
+"xxxYYYY",
+"xyxYXY"
+],
+"moves": [],
+"B": [
+"xxxYYYY",
+"xyxYXY"
+],
+"phi": {
+"x": "y",
+"y": "x"
+}
+},
+{
+"A": [
+"xyxYXY",
+"xxxxYYY"
+],
+"moves": [
+5,
+11
+],
+"B": [
+"xyxYXY",
+"xxxYYxyXY"
+],
+"phi": {
+"x": "X",
+"y": "Y"
+}
+},
+{
+"A": [
+"xyxYXY",
+"xxxYXyxYY"
+],
+"moves": [
+7,
+13,
+13,
+10,
+12,
+3,
+9,
+7,
+8,
+13,
+11,
+12,
+12
+],
+"B": [
+"XYxxyXXXy",
+"xxxYXyxYY"
+],
+"phi": {
+"x": "X",
+"y": "yXXX"
+}
+}
+],
+"end": [
+"xxyXYY",
+"xxxYYxyXY"
+],
+"kind": "EQUIV",
+"target": [
+"xxyXYY",
+"xxxYYxyXY"
+],
+"psi_target": {
+"x": "x",
+"y": "y"
+}
+}

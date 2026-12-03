@@ -1,0 +1,46 @@
+goals: 24612 keys (308431 lines, 10089 over cap 32)
+start xxxxyXy|xyyyxYY  canonical xxxxyXy|xyyyxYY (total 14)  cap 32  allreps 0
+depth 1: +60 new, total 61, 0.0 s, comp-overflow 0
+depth 2: +5153 new, total 5214, 0.0 s, comp-overflow 0
+depth 3: +86446 new, total 91660, 0.7 s, comp-overflow 0
+depth 4: +491587 new, total 583247, 11.9 s, comp-overflow 0
+depth 5: +1007479 new, total 1590726, 78.9 s, comp-overflow 0
+depth 6: +1685628 new, total 3276354, 215.0 s, comp-overflow 0
+depth 7: +1960252 new, total 5236606, 429.8 s, comp-overflow 0
+depth 8: +1889131 new, total 7125737, 676.8 s, comp-overflow 0
+depth 9: +1433511 new, total 8559248, 915.3 s, comp-overflow 0
+depth 10: +1161299 new, total 9720547, 1096.1 s, comp-overflow 0
+depth 11: +693679 new, total 10414226, 1242.9 s, comp-overflow 0
+depth 12: +538594 new, total 10952820, 1331.5 s, comp-overflow 0
+depth 13: +283166 new, total 11235986, 1400.3 s, comp-overflow 0
+depth 14: +205213 new, total 11441199, 1437.0 s, comp-overflow 0
+depth 15: +100479 new, total 11541678, 1463.5 s, comp-overflow 0
+depth 16: +67516 new, total 11609194, 1476.7 s, comp-overflow 0
+depth 17: +31076 new, total 11640270, 1485.6 s, comp-overflow 0
+depth 18: +19440 new, total 11659710, 1489.9 s, comp-overflow 0
+depth 19: +9580 new, total 11669290, 1492.5 s, comp-overflow 0
+depth 20: +6099 new, total 11675389, 1493.9 s, comp-overflow 0
+depth 21: +3337 new, total 11678726, 1494.7 s, comp-overflow 0
+depth 22: +1935 new, total 11680661, 1495.2 s, comp-overflow 0
+depth 23: +1334 new, total 11681995, 1495.5 s, comp-overflow 0
+depth 24: +721 new, total 11682716, 1495.7 s, comp-overflow 0
+depth 25: +529 new, total 11683245, 1495.8 s, comp-overflow 0
+depth 26: +299 new, total 11683544, 1495.9 s, comp-overflow 0
+depth 27: +169 new, total 11683713, 1496.0 s, comp-overflow 0
+depth 28: +106 new, total 11683819, 1496.0 s, comp-overflow 0
+depth 29: +58 new, total 11683877, 1496.0 s, comp-overflow 0
+depth 30: +37 new, total 11683914, 1496.1 s, comp-overflow 0
+depth 31: +25 new, total 11683939, 1496.1 s, comp-overflow 0
+depth 32: +20 new, total 11683959, 1496.1 s, comp-overflow 0
+depth 33: +7 new, total 11683966, 1496.1 s, comp-overflow 0
+depth 34: +7 new, total 11683973, 1496.1 s, comp-overflow 0
+depth 35: +5 new, total 11683978, 1496.1 s, comp-overflow 0
+depth 36: +6 new, total 11683984, 1496.1 s, comp-overflow 0
+depth 37: +4 new, total 11683988, 1496.1 s, comp-overflow 0
+depth 38: +3 new, total 11683991, 1496.1 s, comp-overflow 0
+depth 39: +0 new, total 11683991, 1496.1 s, comp-overflow 0
+EXHAUSTED: component (mod Aut(F2), cap 32, GS edges from canonical reps) has 11683991 states, no goal
+
+real	24m56.853s
+user	74m12.416s
+sys	0m14.106s

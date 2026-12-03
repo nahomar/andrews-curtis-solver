@@ -1,0 +1,296 @@
+{
+"start": [
+"xxyxyXy",
+"xyyxYYXyy"
+],
+"segments": [
+{
+"A": [
+"xxyxyXy",
+"xyyxYYXyy"
+],
+"moves": [],
+"B": [
+"xxyxyXy",
+"xyyxYYXyy"
+],
+"phi": {
+"x": "XY",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyxYXY",
+"xyyXyXYY"
+],
+"moves": [
+3,
+7
+],
+"B": [
+"xyxYXyxYxYY",
+"xyyXyXYY"
+],
+"phi": {
+"x": "YX",
+"y": "X"
+}
+},
+{
+"A": [
+"xxyXXYY",
+"xxyXyyxYXy"
+],
+"moves": [
+3,
+7,
+7,
+9,
+6
+],
+"B": [
+"XYYYxyXYY",
+"xxyXyyxYXy"
+],
+"phi": {
+"x": "yxx",
+"y": "X"
+}
+},
+{
+"A": [
+"xxxyXYY",
+"xxyxYXXYxyXY"
+],
+"moves": [
+11,
+11,
+7,
+7,
+7,
+9,
+6,
+8,
+4,
+13,
+11,
+12,
+10,
+10,
+9,
+7,
+8,
+6,
+6,
+6
+],
+"B": [
+"xxxyXYY",
+"YxyXYxxYx"
+],
+"phi": {
+"x": "Y",
+"y": "xY"
+}
+},
+{
+"A": [
+"xxyxYXy",
+"xyXyXYYY"
+],
+"moves": [
+11,
+13,
+10,
+7,
+7,
+9,
+7,
+4,
+6,
+8,
+6,
+6
+],
+"B": [
+"xxyxYXy",
+"yXYYYxyXYXyxxyx"
+],
+"phi": {
+"x": "yx",
+"y": "XYY"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxyXYYXYYXYxyyXy"
+],
+"moves": [
+11,
+11,
+13,
+10,
+12,
+12,
+9,
+7,
+5,
+10,
+12,
+6,
+8
+],
+"B": [
+"xxyXY",
+"YXYxyyXyxxyXYYYXX"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxyXYYYXXYXYxyyXy"
+],
+"moves": [
+11,
+11,
+13,
+10,
+12,
+12,
+12,
+10,
+10,
+12,
+10,
+12,
+11,
+13,
+9,
+7,
+8,
+5,
+13,
+10,
+9,
+6,
+8
+],
+"B": [
+"xxyXY",
+"yxxyXYYYXXYXYxyXXy"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxyXYYYXXYXYxyXXyy"
+],
+"moves": [
+5,
+11,
+11,
+13,
+10,
+12,
+12,
+12
+],
+"B": [
+"xxyXY",
+"XXYXYxyXX"
+],
+"phi": {
+"x": "x",
+"y": "yX"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxxxYXyy"
+],
+"moves": [
+11,
+11,
+11,
+11,
+12,
+10,
+2,
+7,
+11,
+13,
+10,
+10,
+10,
+10
+],
+"B": [
+"xyXyxxxxY",
+"xxxxYXyy"
+],
+"phi": {
+"x": "x",
+"y": "Yx"
+}
+},
+{
+"A": [
+"xxxxyxYY",
+"xxxxyXYxY"
+],
+"moves": [
+7,
+7,
+7,
+7,
+11,
+11,
+11,
+11,
+13,
+10,
+12,
+2,
+9,
+7,
+8,
+13,
+11,
+12,
+10,
+10,
+10,
+10
+],
+"B": [
+"YxxxxxYxxxx",
+"xxxxyXYxY"
+],
+"phi": {
+"x": "Y",
+"y": "xYYYY"
+}
+}
+],
+"end": [
+"xxy",
+"xyXyyyXYYYY"
+],
+"kind": "TRIVIAL",
+"primitive_relator": 0,
+"theta": {
+"x": "xY",
+"y": "yyX"
+}
+}

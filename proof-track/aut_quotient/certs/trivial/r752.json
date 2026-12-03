@@ -1,0 +1,308 @@
+{
+"start": [
+"xxxyxYY",
+"xxxyXYYXy"
+],
+"segments": [
+{
+"A": [
+"xxxyxYY",
+"xxxyXYYXy"
+],
+"moves": [],
+"B": [
+"xxxyxYY",
+"xxxyXYYXy"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxxyxYY",
+"xxxyXYYXy"
+],
+"moves": [
+11,
+11,
+11,
+7,
+7,
+7,
+9,
+7,
+8,
+4,
+13,
+10,
+12,
+9,
+6,
+8,
+6,
+6,
+6
+],
+"B": [
+"xxxyxYY",
+"YXyxxxYxxx"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxxyxYY",
+"xxxYxxxYXy"
+],
+"moves": [
+11,
+11,
+11,
+12,
+11,
+11,
+11,
+12,
+10,
+2,
+7,
+11,
+13,
+10,
+10,
+10,
+13,
+10,
+10,
+10
+],
+"B": [
+"xxyxYxxxYxxxY",
+"xxxYxxxYXy"
+],
+"phi": {
+"x": "Y",
+"y": "xYYY"
+}
+},
+{
+"A": [
+"xxxyXyy",
+"xxyyyXY"
+],
+"moves": [
+8,
+8,
+7,
+8,
+6,
+6,
+5,
+11,
+11,
+13,
+7,
+7,
+9,
+6,
+9,
+9
+],
+"B": [
+"xxxyXyy",
+"yyXYXYYx"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxxyXyy",
+"xyxYYXyy"
+],
+"moves": [
+7,
+7,
+11,
+13,
+11,
+12,
+12,
+10,
+2,
+7,
+9,
+11,
+13,
+13,
+10,
+12,
+10
+],
+"B": [
+"XyyxxyyxyxY",
+"xyxYYXyy"
+],
+"phi": {
+"x": "yx",
+"y": "X"
+}
+},
+{
+"A": [
+"xxyXXYY",
+"xxyXYYxYXY"
+],
+"moves": [
+3,
+7,
+7,
+9,
+6
+],
+"B": [
+"XYxyXyy",
+"xxyXYYxYXY"
+],
+"phi": {
+"x": "xYY",
+"y": "Y"
+}
+},
+{
+"A": [
+"xxyXY",
+"xyXyxYYxYXyy"
+],
+"moves": [
+11,
+4,
+13
+],
+"B": [
+"xxyXY",
+"XyxYYxYXyyxxxyX"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxxyXXyxYYxYXyy"
+],
+"moves": [
+11,
+11,
+11,
+13,
+7,
+7,
+4,
+10,
+10,
+13,
+11,
+12,
+12,
+6,
+6
+],
+"B": [
+"xxyXY",
+"xYXyyxxx"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxxxYXyy"
+],
+"moves": [
+11,
+11,
+11,
+11,
+12,
+10,
+2,
+7,
+11,
+13,
+10,
+10,
+10,
+10
+],
+"B": [
+"xyXyxxxxY",
+"xxxxYXyy"
+],
+"phi": {
+"x": "x",
+"y": "Yx"
+}
+},
+{
+"A": [
+"xxxxyxYY",
+"xxxxyXYxY"
+],
+"moves": [
+7,
+7,
+7,
+7,
+11,
+11,
+11,
+11,
+13,
+10,
+12,
+2,
+9,
+7,
+8,
+13,
+11,
+12,
+10,
+10,
+10,
+10
+],
+"B": [
+"YxxxxxYxxxx",
+"xxxxyXYxY"
+],
+"phi": {
+"x": "Y",
+"y": "xYYYY"
+}
+}
+],
+"end": [
+"xxy",
+"xyXyyyXYYYY"
+],
+"kind": "TRIVIAL",
+"primitive_relator": 0,
+"theta": {
+"x": "xY",
+"y": "yyX"
+}
+}

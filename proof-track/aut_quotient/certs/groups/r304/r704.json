@@ -1,0 +1,303 @@
+{
+"start": [
+"xxyxyXy",
+"xxYYXyyyy"
+],
+"segments": [
+{
+"A": [
+"xxyxyXy",
+"xxYYXyyyy"
+],
+"moves": [],
+"B": [
+"xxyxyXy",
+"xxYYXyyyy"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyxyXy",
+"xxYYXyyyy"
+],
+"moves": [
+5,
+11,
+11
+],
+"B": [
+"xxyxyXy",
+"YYXyyyxYXY"
+],
+"phi": {
+"x": "XY",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyxYXY",
+"xyyyXYxYY"
+],
+"moves": [
+11,
+13,
+13,
+7,
+7,
+9,
+7,
+8,
+4,
+13,
+10,
+12,
+9,
+6,
+8,
+6,
+6
+],
+"B": [
+"xxyxYXY",
+"xYYxyyXYxx"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyxYXY",
+"xxxYYxyyXY"
+],
+"moves": [
+11,
+5,
+11,
+11
+],
+"B": [
+"xxyxYXY",
+"YYxyyXYxyxyXY"
+],
+"phi": {
+"x": "XY",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyxyXy",
+"xxyXYYxyyyXY"
+],
+"moves": [
+11,
+11,
+13,
+10,
+12,
+4,
+12,
+11
+],
+"B": [
+"xxyxyXy",
+"yyyXYxxyXYxxyxy"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyxyXy",
+"xxyxyyyyXYxxyXY"
+],
+"moves": [
+11,
+8,
+7,
+8,
+6,
+5,
+11,
+13,
+7,
+9,
+6,
+9
+],
+"B": [
+"xxyxyXy",
+"xyyyyXYxxyXYxYXXYx"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyxyXy",
+"xxyXyxYXXyxYYYYXXy"
+],
+"moves": [
+11,
+11,
+13,
+10,
+13,
+11,
+12,
+10,
+10,
+13,
+11,
+12,
+12,
+12,
+7,
+7,
+9,
+4,
+12,
+10,
+10,
+8,
+6,
+6
+],
+"B": [
+"xxyxyXy",
+"yxxyXyxYXXyxYYYxyXy"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyxyXy",
+"xxyXyxYXXyxYYYxyXyy"
+],
+"moves": [
+11,
+8,
+7,
+8,
+6,
+5,
+11,
+13,
+10,
+13,
+11,
+7,
+9,
+6,
+9
+],
+"B": [
+"xxyxyXy",
+"YXXyxYYYxyXyyxYX"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyxyXy",
+"xxyxyXYYxYXyyyXY"
+],
+"moves": [
+5,
+11,
+11,
+13,
+11,
+13,
+10
+],
+"B": [
+"xxyxyXy",
+"YYxYXyyyXYY"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyxyXy",
+"xyXyyyyxYYY"
+],
+"moves": [
+7,
+13,
+13,
+13,
+10,
+3,
+7,
+11,
+12,
+12,
+12
+],
+"B": [
+"yxyXyxYYYYxYXyyy",
+"xyXyyyyxYYY"
+],
+"phi": {
+"x": "yXXX",
+"y": "X"
+}
+},
+{
+"A": [
+"xxxxyxYY",
+"xxxxyXYXYxyxY"
+],
+"moves": [
+5,
+11,
+11,
+11,
+11,
+13
+],
+"B": [
+"xxxxyxYY",
+"XYXYxyxyX"
+],
+"phi": {
+"x": "y",
+"y": "XY"
+}
+}
+],
+"end": [
+"xxyXXYY",
+"xyxyyyyXy"
+],
+"kind": "EQUIV",
+"target": [
+"xxyXXYY",
+"xyxyyyyXy"
+],
+"psi_target": {
+"x": "x",
+"y": "y"
+}
+}

@@ -1,0 +1,293 @@
+{
+"start": [
+"xxxyXXY",
+"xxyyxYYY"
+],
+"segments": [
+{
+"A": [
+"xxxyXXY",
+"xxyyxYYY"
+],
+"moves": [],
+"B": [
+"xxxyXXY",
+"xxyyxYYY"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxxyXXY",
+"xxyyxYYY"
+],
+"moves": [
+11,
+11,
+13,
+13,
+7,
+7,
+7,
+9,
+6,
+4,
+11,
+12,
+7,
+8,
+6,
+6,
+6
+],
+"B": [
+"xxxyXXY",
+"YYxxyyXYxxx"
+],
+"phi": {
+"x": "X",
+"y": "y"
+}
+},
+{
+"A": [
+"xxxyXXY",
+"xxxyXYYxxyy"
+],
+"moves": [
+11,
+11,
+11,
+13,
+10,
+12,
+12,
+9,
+7,
+7,
+8,
+6,
+6,
+5,
+11,
+11,
+13,
+7,
+7,
+9,
+6,
+6,
+8
+],
+"B": [
+"xxxyXXY",
+"yxxxyXYYXyxx"
+],
+"phi": {
+"x": "X",
+"y": "yxx"
+}
+},
+{
+"A": [
+"xxxyXXY",
+"xxyXYxYYXy"
+],
+"moves": [
+11,
+11,
+13,
+10,
+7,
+7,
+7,
+9,
+4,
+12,
+8,
+6,
+6,
+6
+],
+"B": [
+"xxxyXXY",
+"xYYXyxxyXXXYxxx"
+],
+"phi": {
+"x": "X",
+"y": "y"
+}
+},
+{
+"A": [
+"xxxyXXY",
+"xxxxyXXXYxxYXyy"
+],
+"moves": [
+11,
+11,
+11,
+11,
+13,
+10,
+10,
+10,
+12,
+11,
+11,
+12,
+10,
+9,
+7,
+7,
+8,
+5,
+13,
+9,
+6,
+6,
+8
+],
+"B": [
+"xxxyXXY",
+"yxxxxyXXXYxxYXXXXyxx"
+],
+"phi": {
+"x": "x",
+"y": "yXX"
+}
+},
+{
+"A": [
+"xxxyXXY",
+"xxxxyXXXXyxxxYXXYY"
+],
+"moves": [
+11,
+11,
+11,
+11,
+13,
+10,
+7,
+7,
+7,
+4,
+10,
+10,
+10,
+13,
+11,
+11,
+6,
+6,
+6
+],
+"B": [
+"xxxyXXY",
+"xYXXYYxxxxyXy"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxxyXXY",
+"xxxxyXyxYXXYY"
+],
+"moves": [
+9,
+7,
+7,
+8,
+6,
+5,
+11,
+7,
+9,
+6,
+6,
+8
+],
+"B": [
+"xxxyXXY",
+"xxxyXyxYXXYYXXyxxY"
+],
+"phi": {
+"x": "X",
+"y": "y"
+}
+},
+{
+"A": [
+"xxxyXXY",
+"xxxyxxYXXyyXXyxYXY"
+],
+"moves": [
+11,
+11,
+11,
+13,
+11,
+11,
+12,
+7,
+7,
+4,
+10,
+10,
+13,
+6,
+6
+],
+"B": [
+"xxxyXXY",
+"yXXyxYXYxxxyxxYxyXX"
+],
+"phi": {
+"x": "x",
+"y": "yxx"
+}
+},
+{
+"A": [
+"xxxyXXY",
+"xxxyxxYxyyyxYXXXY"
+],
+"moves": [
+5,
+11,
+11,
+11,
+13,
+11
+],
+"B": [
+"xxxyXXY",
+"xYxyyyxY"
+],
+"phi": {
+"x": "X",
+"y": "y"
+}
+}
+],
+"end": [
+"xxxyXXY",
+"xyxyxYYY"
+],
+"kind": "EQUIV",
+"target": [
+"xxxyXXY",
+"xyxyxyxYY"
+],
+"psi_target": {
+"x": "X",
+"y": "yx"
+}
+}

@@ -1,0 +1,298 @@
+{
+"start": [
+"xxyXYXy",
+"xyXyyXyyy"
+],
+"segments": [
+{
+"A": [
+"xxyXYXy",
+"xyXyyXyyy"
+],
+"moves": [],
+"B": [
+"xxyXYXy",
+"xyXyyXyyy"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXYXy",
+"xyXyyXyyy"
+],
+"moves": [
+7,
+3,
+7,
+9,
+6
+],
+"B": [
+"YXyxYYYxYY",
+"xyXyyXyyy"
+],
+"phi": {
+"x": "yxx",
+"y": "x"
+}
+},
+{
+"A": [
+"xxxyxYY",
+"xxxYxYXy"
+],
+"moves": [
+11,
+11,
+11,
+12,
+11,
+12,
+10,
+2,
+7,
+11,
+13,
+10,
+13,
+10,
+10,
+10
+],
+"B": [
+"xxyxYxxxYxY",
+"xxxYxYXy"
+],
+"phi": {
+"x": "X",
+"y": "YX"
+}
+},
+{
+"A": [
+"xxxyXYY",
+"xxYxyxxYY"
+],
+"moves": [
+11,
+11,
+12,
+11,
+13,
+11,
+7,
+7,
+7,
+9,
+6,
+4,
+11,
+12,
+7,
+8,
+6,
+6,
+6
+],
+"B": [
+"xxxyXYY",
+"YxxYxyxYYxxx"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxxyXYY",
+"xxxYxxYxyxYY"
+],
+"moves": [
+7,
+7,
+7,
+11,
+11,
+11,
+12,
+11,
+11,
+12,
+11,
+13,
+11,
+12,
+2,
+9,
+6,
+8,
+13,
+10,
+12,
+10,
+13,
+10,
+10,
+13,
+10,
+10,
+10
+],
+"B": [
+"YxxxYxxxYxxYx",
+"xxxYxxYxyxYY"
+],
+"phi": {
+"x": "YX",
+"y": "XYXYX"
+}
+},
+{
+"A": [
+"xxyxYY",
+"xxyXyXYXYXy"
+],
+"moves": [
+11,
+11,
+7,
+7,
+9,
+7,
+8,
+4,
+13,
+10,
+9,
+6,
+8,
+6,
+6
+],
+"B": [
+"xxyxYY",
+"yXYXYXyxxYxxy"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyxYY",
+"xxyyXYXYXyxxY"
+],
+"moves": [
+11,
+11,
+4,
+13,
+13,
+10,
+12,
+10
+],
+"B": [
+"xxyxYY",
+"YXyxxYxxx"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyxYY",
+"xxxYXyxxY"
+],
+"moves": [
+11,
+11,
+11,
+12,
+10,
+2,
+7,
+11,
+13,
+10,
+10,
+10
+],
+"B": [
+"xyxYxxYxxxY",
+"xxxYXyxxY"
+],
+"phi": {
+"x": "Xy",
+"y": "yXyXy"
+}
+},
+{
+"A": [
+"xxyxYY",
+"xxYxYXy"
+],
+"moves": [
+11,
+11,
+12,
+11,
+12,
+10,
+2,
+7,
+11,
+13,
+10,
+13,
+10,
+10
+],
+"B": [
+"xyxYxxYxY",
+"xxYxYXy"
+],
+"phi": {
+"x": "xY",
+"y": "YxY"
+}
+},
+{
+"A": [
+"xxyxYY",
+"xyyXYxY"
+],
+"moves": [
+11,
+2,
+10
+],
+"B": [
+"xxxYx",
+"xyyXYxY"
+],
+"phi": {
+"x": "x",
+"y": "Yx"
+}
+}
+],
+"end": [
+"xxxy",
+"xyXyXYY"
+],
+"kind": "TRIVIAL",
+"primitive_relator": 0,
+"theta": {
+"x": "xY",
+"y": "yyXyX"
+}
+}

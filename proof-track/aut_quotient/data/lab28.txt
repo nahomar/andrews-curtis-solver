@@ -1,0 +1,1012 @@
+[0/844] states 8078795, 624 s
+[400/844] states 140329626, 9144 s
+[650/844] states 157932976, 10168 s
+[700/844] states 158729717, 10236 s
+START AK3 xxxYYYY|xyxYXY AK3 group AK3 trivial 0
+START P1 XyyxYYY|YxxyXXX P1 group P1 trivial 0
+START P2 XyyxYYY|XyxxyXX P2 group P2 trivial 0
+START C3 xxyXy|xyyyyyxYY C3 group C3 trivial 0
+START C4 xxxxyXy|xyyyxYY C4 group C4 trivial 0
+START C6 xxyxxYY|xyXYYXy C6 group P1 trivial 0
+START r001 xxyXYY|xxxYYXy AK3 group AK3 trivial 0
+START r002 xyxYXY|xxxxYYY AK3 group AK3 trivial 0
+START r003 xxyxYXY|xyXyxYY C3 group C3 trivial 0
+START r004 xxxxyyy|xyxyyxY C3 group C3 trivial 0
+START r005 xxyXyXY|xyxyXYY AK3 group AK3 trivial 0
+START r006 xxyxYXY|xyXyXYY AK3 group AK3 trivial 0
+START r007 xxxxyXy|xyyyxYY C4 group C4 trivial 0
+START r008 xxyXYXy|xyXyxYY C3 group C3 trivial 0
+START r009 xxxyXXy|xyyXYYY P2 group P2 trivial 0
+START r010 xxxyXXY|xyyXYYY P1 group P1 trivial 0
+START r011 xxyXy|xyyyXYYYY AK3 group AK3 trivial 0
+START r012 xxyXXYY|xyxYYXy P2 group P2 trivial 0
+START r013 xxyXyXY|xyXYYXy AK3 group AK3 trivial 0
+START r014 xxyxxYY|xyXYYXy C6 group P1 trivial 0
+START r015 xxyXy|xyyyyyxYY C3 group C3 trivial 0
+START r016 xxxyXYY|xyyXYxY AK3 group AK3 trivial 0
+START r017 xxyxyXY|xxxxYXyy R64 group r017 trivial 0
+START r018 xxxyXYY|xxxxYYXy R24 group r018 trivial 0
+START r019 xyxYXY|xxYXyXyXY C3 group C3 trivial 0
+START r020 xxyxYXY|xxYYYXyy R73 group r020 trivial 1
+START r021 xxyXYY|xxxYXyyXY AK3 group AK3 trivial 0
+START r022 xxyxYY|xxxxYYYxy R9 group r022 trivial 0
+START r023 xxxyxyy|xyyyXYxY R35 group r020 trivial 1
+START r024 xxyXyXY|xxYYXYYY R86 group P2 trivial 0
+START r025 xxyXyXY|xxYYYXYY AK3 group AK3 trivial 0
+START r026 xxxyXXY|xyXYYXyy P1 group P1 trivial 0
+START r027 xxyXYXy|xyXyyxYY R54 group r027 trivial 0
+START r028 xxyXYY|xxYxxYYXy P2 group P2 trivial 0
+START r029 xxyXYY|xxxYYXyxY R14 group r029 trivial 0
+START r030 xyxYXY|xxxYxYYxY R28 group P1 trivial 0
+START r031 xxxyXXy|xyXYYxyy R46 group r031 trivial 0
+START r032 xxxyXXy|xyxyyXYY R40 group r032 trivial 0
+START r033 xxyxYXY|xyyXYxYY P2 group P2 trivial 0
+START r034 xxyXYY|xxxYXyXXY AK3 group AK3 trivial 0
+START r035 xxyxYY|xxxYxyXXY AK3 group AK3 trivial 0
+START r036 xxyXYXy|xyXYYYXy C3 group C3 trivial 0
+START r037 xxxyxYY|xxxYXYxy R38 group r020 trivial 1
+START r038 xyxYXY|xxyXXyXXy C3 group C3 trivial 0
+START r039 xxyxYY|xyXYYXyXy AK3 group AK3 trivial 0
+START r040 xxyXYY|xxxYXYYXy P2 group P2 trivial 0
+START r041 xxyXXYY|xyXyxYYY R80 group r041 trivial 0
+START r042 xxxyXYY|xyyXYxYY AK3 group AK3 trivial 0
+START r043 xxxyXyy|xyXYYYXy R54 group r027 trivial 0
+START r044 xxyXXYY|xyyxyyXY P2 group P2 trivial 0
+START r045 xxyxYY|xxxxYXyXY C3 group C3 trivial 0
+START r046 xxyXYY|xxYXyXyxY AK3 group AK3 trivial 0
+START r047 xxyXYY|xxxYYxYXy R16 group r017 trivial 0
+START r048 xxyXYY|xxxYxYYXy R18 group r048 trivial 0
+START r049 xxyXyXY|xxxyXXYY AK3 group AK3 trivial 0
+START r050 xxyXYY|xxxYYXYxy R21 group r050 trivial 0
+START r051 xxyXXYY|xyyxYYXy AK3 group AK3 trivial 0
+START r052 xxyXyXY|xyXyxYYY AK3 group AK3 trivial 0
+START r053 xxxyXXY|xyXyyXYY R53 group r053 trivial 0
+START r054 xxyXYY|xxxYYXYXy R23 group r054 trivial 0
+START r055 xxyXYY|xxxYXYYxy AK3 group AK3 trivial 0
+START r056 xxyxYXY|xxyyXYYY AK3 group AK3 trivial 0
+START r057 xxyxyXy|xxxyyyyy R62 group r057 trivial 0
+START r058 xxxyXXY|xyxYYYXy R52 group r058 trivial 0
+START r059 xxxyXXY|xyXYYxyy P2 group P2 trivial 0
+START r060 xxxyXyy|xyyxYYXy AK3 group AK3 trivial 0
+START r061 xxxyxYY|xxYxxYxy R9 group r022 trivial 0
+START r062 xxxyXXY|xyxYYxyy P1 group P1 trivial 0
+START r063 xyxYXY|xxxYxyXXY AK3 group AK3 trivial 0
+START r064 xxyXYY|xxxYYXyXy R20 group r064 trivial 0
+START r065 xxyxYY|xyyxYxYxY C3 group C3 trivial 0
+START r066 xxxyXXY|xyxYYXyy P2 group P2 trivial 0
+START r067 xxyXYY|xxYxyyXXY AK3 group AK3 trivial 0
+START r068 xxyXYY|xxxxYYYXy R17 group r068 trivial 0
+START r069 xxyXyXY|xyXyyxYY AK3 group AK3 trivial 0
+START r070 xyxYXY|xxYxyXyXY AK3 group AK3 trivial 0
+START r071 xxyXYY|xxYXyXyXy AK3 group AK3 trivial 0
+START r072 xxyxyxY|xxxYxyXy R9 group r022 trivial 0
+START r073 xxyXYY|xxYxYXYXy R14 group r029 trivial 0
+START r074 xyxYXY|xxxYXyXYY C3 group C3 trivial 0
+START r075 xyxYXY|xxxxxYYYY R24 group r018 trivial 0
+START r076 xxyXy|xyXYYYYXyy C3 group C3 trivial 0
+START r077 xxxyXXy|xyXYYXYY R47 group r020 trivial 1
+START r078 xxxyXXy|xyxyyyXY R41 group r078 trivial 0
+START r079 xxyXyXY|xyxYYXYY R90 group r017 trivial 0
+START r080 xxyXYY|xxYXyyXXY AK3 group AK3 trivial 0
+START r081 xxyXyXY|xxxYXyXy AK3 group AK3 trivial 0
+START r082 xxyXyXY|xyyxYYXy R18 group r048 trivial 0
+START r083 xxyxYXY|xxYxyXXY AK3 group AK3 trivial 0
+START r084 xyxYXY|xxxYXXyXY C3 group C3 trivial 0
+START r085 xxyXyXY|xyXYYYXy R24 group r018 trivial 0
+START r086 xxyXYY|xxxxYXYXy R16 group r017 trivial 0
+START r087 xxyXYY|xxxYYXyXY P2 group P2 trivial 0
+START r088 xxyxyXy|xxYYXyyy P2 group P2 trivial 0
+START r089 xxyXYY|xxxYXXYXy AK3 group AK3 trivial 0
+START r090 xxxyXyy|xxYxyXXy AK3 group AK3 trivial 0
+START r091 xxyXYY|xxYxYXyXy P2 group P2 trivial 0
+START r092 xxyXYY|xxxxYXyXY AK3 group AK3 trivial 0
+START r093 xxyXYXy|xxYYXYYY R93 group r093 trivial 0
+START r094 xxyXYXy|xyyXyXyy R96 group r094 trivial 0
+START r095 xxyXyXY|xxxYXYXy AK3 group AK3 trivial 0
+START r096 xxyXyXY|xyXYYXYY AK3 group AK3 trivial 0
+START r097 xxyXYXy|xyyXyyxY R97 group r097 trivial 0
+START r098 xxyXyXY|xyyXYxYY AK3 group AK3 trivial 0
+START r099 xxyXyXY|xyXYYXyy R92 group r099 trivial 0
+START r100 xxyXy|xyxyxyyyyy AK3 group AK3 trivial 0
+START r101 xxxxyyy|xxxyXYXy C3 group C3 trivial 0
+START r102 xxxyxYY|xxxYxYxy R36 group r020 trivial 1
+START r103 xxxyXXY|xyXyxYYY R53 group r053 trivial 0
+START r104 xxxxyXy|xyXYYYXy R32 group r104 trivial 0
+START r105 xxyxyXy|xyXYYYXy C3 group C3 trivial 0
+START r106 xxyXYY|xxYXyxxYY AK3 group AK3 trivial 0
+START r107 xxyXYY|xxxxYXXXy AK3 group AK3 trivial 0
+START r108 xxyxYY|xxYXyXyXY C3 group C3 trivial 0
+START r109 xxyxYXY|xyyxYYxY R54 group r027 trivial 0
+START r110 xxyXYXy|xxyXXyXY AK3 group AK3 trivial 0
+START r111 xxyxYXY|xxxxYYxY AK3 group AK3 trivial 0
+START r112 xxyXyXY|xyxyyyXy R9 group r022 trivial 0
+START r113 xxyXyXY|xxyyyyXy AK3 group AK3 trivial 0
+START r114 xxyXYY|xxxYYxyXY AK3 group AK3 trivial 0
+START r115 xxyXyXY|xyyXYYxY P2 group P2 trivial 0
+START r116 xxyxYY|xxxxYXYXy R9 group r022 trivial 0
+START r117 xyxYXY|xxyXXyxYY C3 group C3 trivial 0
+START r118 xxyxYY|xxYXYYxyy R9 group r022 trivial 0
+START r119 xxyxYY|xxxYXXYxy R9 group r022 trivial 0
+START r120 xxxyXYY|xxxYXyXY AK3 group AK3 trivial 0
+START r121 xxxyxYY|xxxYxYXy R37 group r020 trivial 1
+START r122 xxyxYY|xxYXyXyxY AK3 group AK3 trivial 0
+START r123 xxxyXYY|xxYxxYXy AK3 group AK3 trivial 0
+START r124 xxyXyXY|xxYYYYXy R24 group r018 trivial 0
+START r125 xxyXYY|xxxYYXYxY R22 group r022 trivial 0
+START r126 xxxyXXy|xyyXyyxY R49 group r126 trivial 0
+START r127 xxyXyXY|xyXYYxyy R18 group r048 trivial 0
+START r128 xxyXyXY|xyxyyXYY R80 group r041 trivial 0
+START r129 xxyXYXy|xyXyxYYY R94 group r129 trivial 0
+START r130 xyxYXY|xxxYxYXXY C3 group C3 trivial 0
+START r131 xxyXYXy|xxxyXXyy C3 group C3 trivial 0
+START r132 xyxYXY|xxxyXXyXY AK3 group AK3 trivial 0
+START r133 xxyXyXY|xyxyXYYY R24 group r018 trivial 0
+START r134 xxyXy|xyyyxyyyxY C3 group C3 trivial 0
+START r135 xxyXy|xyyxyyyyxY C3 group C3 trivial 0
+START r136 xxyXy|xyxyyyyyxY C3 group C3 trivial 0
+START r137 xxyXy|xxyyyyyyxY C3 group C3 trivial 0
+START r138 xxyXYY|xxxyyXXXY P2 group P2 trivial 0
+START r139 xxxyXYY|xxYxyXXY AK3 group AK3 trivial 0
+START r140 xxyXYXy|xyXYYXyy C3 group C3 trivial 0
+START r141 xxyXYY|xxxyXyXXY AK3 group AK3 trivial 0
+START r142 xxyXXYY|xyxyXYYY R58 group r142 trivial 0
+START r143 xxyXyXY|xyxYXyyy AK3 group AK3 trivial 0
+START r144 xxyXyXY|xyxYXYYY R88 group r048 trivial 0
+START r145 xxyXYXy|xxyXXyxY C3 group C3 trivial 0
+START r146 xyxYXY|xxxYXyxYY AK3 group AK3 trivial 0
+START r147 xxyXYY|xxYxYXYxy R22 group r022 trivial 0
+START r148 xxyXyXY|xyxYYYXy R91 group r099 trivial 0
+START r149 xxyxYY|xxyXXYYxy R9 group r022 trivial 0
+START r150 xyxYXY|xxxxYXXYY C3 group C3 trivial 0
+START r151 xxyxYY|xxxxxxYXY C3 group C3 trivial 0
+START r152 xyxYXY|xxxxYxYYY R25 group r041 trivial 0
+START r153 xxyxyxY|xxYYxyyy R61 group r020 trivial 1
+START r154 xxxxyXy|xyXYYxyy R30 group r064 trivial 0
+START r155 xxxxyXy|xyxyyXYY R31 group r155 trivial 0
+START r156 xxxxyXy|xxyyyXYY R30 group r064 trivial 0
+START r157 xxyXYY|xxYXyXyXY AK3 group AK3 trivial 0
+START r158 xxyxyXY|xyXyXYYY R68 group r029 trivial 0
+START r159 xxxyXYY|xyxYYYXy R60 group r159 trivial 0
+START r160 xxxyXXY|xyxyXYYY R51 group r160 trivial 0
+START r161 xxxyXXy|xyXyyxYY R43 group r161 trivial 0
+START r162 xxyXYXy|xxxyXyXy C3 group C3 trivial 0
+START r163 xxyXyXY|xyxYYXyy R89 group r068 trivial 0
+START r164 xxyXYXy|xxxyXyXY AK3 group AK3 trivial 0
+START r165 xxyxyxY|xxxxYXyy R9 group r022 trivial 0
+START r166 xxyXYY|xxyxxYYXY AK3 group AK3 trivial 0
+START r167 xxyXXYY|xyxyyyXY R77 group r167 trivial 0
+START r168 xxyxyXy|xyXyXYYY C3 group C3 trivial 0
+START r169 xxxyXyy|xyyyXYxY R9 group r022 trivial 0
+START r170 xyxYXY|xxyXXyyXY AK3 group AK3 trivial 0
+START r171 xxyXYXy|xyXyyyxY R94 group r129 trivial 0
+START r172 xxxxyyy|xyXYYxyy AK3 group AK3 trivial 0
+START r173 xxyXYY|xxxxYYYXY R16 group r017 trivial 0
+START r174 xxyXyXY|xxyXXYXy AK3 group AK3 trivial 0
+START r175 xxyXYXy|xyyXyXYY R58 group r142 trivial 0
+START r176 xxxyXYY|xxxYXYxy R56 group r020 trivial 1
+START r177 xxyXYY|xxxYxyXXY AK3 group AK3 trivial 0
+START r178 xxxyxYY|xxYYYxyy R38 group r020 trivial 1
+START r179 xxyxYXY|xxYYYxyy R72 group r179 trivial 0
+START r180 xxyXYY|xxYxxYYXY AK3 group AK3 trivial 0
+START r181 xxyXYY|xxxxxYYXY R14 group r029 trivial 0
+START r182 xxyXy|xyXYYYxyyy AK3 group AK3 trivial 0
+START r183 xxyXy|xxyyyyXYYY AK3 group AK3 trivial 0
+START r184 xxyXYY|xxYxyXyXY AK3 group AK3 trivial 0
+START r185 xxyXy|xxyyyyyXYY AK3 group AK3 trivial 0
+START r186 xxyXYY|xxxYXyXXy AK3 group AK3 trivial 0
+START r187 xxyXYXy|xyXyyXYY R80 group r041 trivial 0
+START r188 xxyXYXy|xxxYXYXY AK3 group AK3 trivial 0
+START r189 xxyXYXy|xyXyXYYY R80 group r041 trivial 0
+START r190 xyxYXY|xxxxYXXXY C3 group C3 trivial 0
+START r191 xxyXYXy|xyXYYxyy AK3 group AK3 trivial 0
+START r192 xxyXYXy|xxyyyXYY C6 group P1 trivial 0
+START r193 xxyxYY|xxxxYxYXy R8 group r020 trivial 1
+START r194 xxxyXXY|xxyyxYYY R50 group r194 trivial 0
+START r195 xxxyXXY|xyxyxYYY R50 group r194 trivial 0
+START r196 xxyXXYY|xyxYYYXY R79 group r196 trivial 0
+START r197 xxyxxYY|xyxyxYYY AK3 group AK3 trivial 0
+START r198 xxyXy|xyXYYxyyyy AK3 group AK3 trivial 0
+START r199 xxyxYXY|xyxyxYYY C3 group C3 trivial 0
+START r200 xxyxYXY|xxyyxYYY C3 group C3 trivial 0
+START r201 xxyxYXY|xxxxxYYY P2 group P2 trivial 0
+START r202 xyxYXY|xxYxYXyXY C3 group C3 trivial 0
+START r203 xyxyxY|xxxxyXXXY AK3 group AK3 trivial 0
+START r204 xxyXyXY|xyyxYYXY R18 group r048 trivial 0
+START r205 xxyXYXy|xyxyyXyy C6 group P1 trivial 0
+START r206 xxyXYY|xxYxYXyXY AK3 group AK3 trivial 0
+START r207 xyxyxY|xxxxxxyXy C3 group C3 trivial 0
+START r208 xxyXyXY|xyxyyXyy AK3 group AK3 trivial 0
+START r209 xxyXyXY|xxyyyXyy R82 group P2 trivial 0
+START r210 xxyxYY|xxxYYYXyy R9 group r022 trivial 0
+START r211 xyxYXY|xxxxYYxYY R26 group r211 trivial 0
+START r212 xxxyXXY|xyxyyXYY R50 group r194 trivial 0
+START r213 xxxyXXY|xxyyXYYY R51 group r160 trivial 0
+START r214 xyxYXY|xxxxyXXXY AK3 group AK3 trivial 0
+START r215 xxyXyXY|xxxyXYXy AK3 group AK3 trivial 0
+START r216 xxyxYXY|xyXyxYYY R74 group r057 trivial 0
+START r217 xxxyXYY|xxxYYXXy R58 group r142 trivial 0
+START r218 xxxyXXY|xyXyyxYY R52 group r058 trivial 0
+START r219 xxyxYXY|xxxYXyXY C3 group C3 trivial 0
+START r220 xxyxyXY|xxYYXyyy R66 group r220 trivial 0
+START r221 xxyXyXY|xyXyyXYY AK3 group AK3 trivial 0
+START r222 xxxyXXy|xyXyyyxY R44 group r222 trivial 0
+START r223 xxxyXXy|xyXYYYXy R48 group r223 trivial 0
+START r224 xyxYXY|xxxYxxYYY R27 group r142 trivial 0
+START r225 xxyXyXY|xxyXXYxy AK3 group AK3 trivial 0
+START r226 xxyXyXY|xxYYYXyy R87 group r226 trivial 0
+START r227 xxxxyyy|xxxyXyXY C3 group C3 trivial 0
+START r228 xxyxyXY|xxxYXyXy AK3 group AK3 trivial 0
+START r229 xxyXYY|xxYXYXyXy AK3 group AK3 trivial 0
+START r230 xxxyXYY|xxxYXYXy R57 group r230 trivial 0
+START r231 xxyxYXY|xyyxYxYY R75 group r231 trivial 0
+START r232 xxxyXyy|xyyXyxYY R9 group r022 trivial 0
+START r233 xxyXyXY|xxYYXyyy R85 group r233 trivial 0
+START r234 xxyXXYY|xyyxYYXY R9 group r022 trivial 0
+START r235 xxxyXYY|xyXyxYYY R58 group r142 trivial 0
+START r236 xxyxyXY|xxxYXyxy AK3 group AK3 trivial 0
+START r237 xxxyXYY|xxxYxYXy R55 group r230 trivial 0
+START r238 xxyxYY|xxYXYxyXy R13 group r020 trivial 1
+START r239 xxxyXXy|xyXyXYYY R42 group r239 trivial 0
+START r240 xxxyXXY|xyxyyxYY R51 group r160 trivial 0
+START r241 xxyxYXY|xyXyyXYY R18 group r048 trivial 0
+START r242 xxyXyXY|xyyyXYxY AK3 group AK3 trivial 0
+START r243 xxyxyXY|xxYYxyyy R65 group r196 trivial 0
+START r244 xxyXYY|xxYXyyXXy AK3 group AK3 trivial 0
+START r245 xxyxyXy|xyyxYYXy AK3 group AK3 trivial 0
+START r246 xxyXXYY|xyxYYYXy R78 group r246 trivial 0
+START r247 xxyxyXY|xyyyxYxY R69 group r022 trivial 0
+START r248 xxxyXYY|xyxyxYYY R59 group r029 trivial 0
+START r249 xxyxyXY|xyyxyyxYY R223 group r022 trivial 0
+START r250 xxyxyXY|xxyyyyxYY R68 group r029 trivial 0
+START r251 xxyXYXy|xxyXyXyxY R54 group r027 trivial 0
+START r252 xxyXYXy|xxYxYXyXY R74 group r057 trivial 0
+START r253 xxyxyxY|xxYXyyXXY R194 group r020 trivial 1
+START r254 xxyXYXy|xxYxYXYXY R58 group r142 trivial 0
+START r255 xxyXyXY|xyxYYXYYY R294 group r255 trivial 0
+START r256 xxxyXXY|xxyXYYYxy R53 group r053 trivial 0
+START r257 xxyXyXY|xxYxyXXyy R9 group r022 trivial 0
+START r258 xxyXyXY|xxyyXXYxy R18 group r048 trivial 0
+START r259 xxyXyXY|xxYXYXYXy AK3 group AK3 trivial 0
+START r260 xxyXy|xxxyyyxyyyy C3 group C3 trivial 0
+START r261 xxxyXYY|xxYXYxyXy R157 group r020 trivial 1
+START r262 xxyXyXY|xxyXYXyXy P2 group P2 trivial 0
+START r263 xxyXyXY|xyyXYYxYY R311 group r068 trivial 0
+START r264 xxyXXYY|xyxyXYYYY P2 group P2 trivial 0
+START r265 xxxyXXy|xxyXyyxyy R47 group r020 trivial 1
+START r266 xxxyXXy|xxyXyxyyy R41 group r078 trivial 0
+START r267 xxyXXYY|xyyXyxYYY R268 group r267 trivial 0
+START r268 xxyXyXY|xyXyxyyyy AK3 group AK3 trivial 0
+START r269 xxyXyXY|xyyxyyyXy R306 group r020 trivial 1
+START r270 xxyXyXY|xyxyyyyXy R290 group r270 trivial 0
+START r271 xxyXyXY|xxyyyyyXy R24 group r018 trivial 0
+START r272 xxyxyXY|xxyxxYxyy R69 group r022 trivial 0
+START r273 xxxyXYY|xxYxxYYxy R166 group r020 trivial 1
+START r274 xxxyXYY|xxxYYxyxY R59 group r029 trivial 0
+START r275 xxyXYXy|xyXyyyXYY R322 group r275 trivial 0
+START r276 xxyXy|xxxxyyyyyyy C3 group C3 trivial 0
+START r277 xxyxYXY|xyyxYxYYY R242 group r277 trivial 0
+START r278 xxyxyXY|xxxYxyyXy R214 group r050 trivial 0
+START r279 xxxyXYY|xxxYXYYxy R58 group r142 trivial 0
+START r280 xxyXXYY|xxxyyXYXY R252 group r280 trivial 0
+START r281 xxxyXXY|xxxYYxyyy P1 group P1 trivial 0
+START r282 xxyXyXY|xyyyXyXyy R86 group P2 trivial 0
+START r283 xxxyXXY|xyXyxYYXY R50 group r194 trivial 0
+START r284 xxyXYXy|xxxYXyyXY R74 group r057 trivial 0
+START r285 xxyXYXy|xxYXyXyXY R125 group r129 trivial 0
+START r286 xxyxYxy|xxxxxxxyy C3 group C3 trivial 0
+START r287 xxyXYXy|xxYXYXYXY AK3 group AK3 trivial 0
+START r288 xxxyXYY|xxYXyXYXy AK3 group AK3 trivial 0
+START r289 xxyXyXY|xyxYYYXyy R295 group r289 trivial 0
+START r290 xxxxyyy|xxxyXyyxY AK3 group AK3 trivial 0
+START r291 xxxyXyy|xxyyXXYxy R144 group r291 trivial 0
+START r292 xxyxYXY|xxxYYxYXy R232 group r292 trivial 0
+START r293 xxxyXyy|xxyyxyXXY AK3 group AK3 trivial 0
+START r294 xxxyXXy|xyxyXYXYY R40 group r032 trivial 0
+START r295 xxyXXYY|xxxyXyyXY P2 group P2 trivial 0
+START r296 xxyXyXY|xyXYYYXyy R302 group r296 trivial 0
+START r297 xxxxyyy|xyyxyyxYY C3 group C3 trivial 0
+START r298 xxxyXXY|xxyXYYxyy P1 group P1 trivial 0
+START r299 xxxyXyy|xxYXyXYXY R147 group r299 trivial 0
+START r300 xxyXXYY|xyxYYXYYY R260 group r020 trivial 1
+START r301 xxxyXXY|xxyyXYYXy R51 group r160 trivial 0
+START r302 xxxyXXY|xyxyXYYXy R53 group r053 trivial 0
+START r303 xxxyXXy|xyxYXyyXY R133 group r303 trivial 0
+START r304 xxyxyXy|xxYYXyyyy R201 group r304 trivial 0
+START r305 xxxyXYY|xxxYxYYxy R157 group r020 trivial 1
+START r306 xxyxYXY|xxxYYXyxY R233 group r020 trivial 1
+START r307 xxyxYXY|xxxYxYYXy R231 group r020 trivial 1
+START r308 xxxxyyy|xxxyxyyxy AK3 group AK3 trivial 0
+START r309 xxyXyXY|xyxYXyyyy R291 group r054 trivial 0
+START r310 xxxxyXy|xyxYxyyXY C4 group C4 trivial 0
+START r311 xxxyXXY|xxyxyxYYY P2 group P2 trivial 0
+START r312 xxyXyXY|xyyXYYYXY R314 group r312 trivial 0
+START r313 xxyXYXy|xxxYXyXYY R74 group r057 trivial 0
+START r314 xxyXyXY|xxYYYXyyy R282 group r314 trivial 0
+START r315 xxxyxYY|xxYXYxyXy R126 group r020 trivial 1
+START r316 xxyXYXy|xyXyyyyXy R327 group C3 trivial 0
+START r317 xxxyXXY|xxyyXyXYY R50 group r194 trivial 0
+START r318 xxxyXXY|xyxyXyXYY R51 group r160 trivial 0
+START r319 xxyxyXY|xxyyXyxxY AK3 group AK3 trivial 0
+START r320 xxxyXYY|xxyxxYXYY AK3 group AK3 trivial 0
+START r321 xxxyXYY|xxxyxYYXY AK3 group AK3 trivial 0
+START r322 xxxxyXy|xxyyxYxyy R32 group r104 trivial 0
+START r323 xxyXyXY|xxxYXYXyy R24 group r018 trivial 0
+START r324 xxxyXXy|xxyxyyXyy R46 group r031 trivial 0
+START r325 xxxyXXy|xxyyxyXyy R40 group r032 trivial 0
+START r326 xxxyXYY|xxyxxYYXY R164 group r050 trivial 0
+START r327 xxyXyXY|xxYxyyXXY AK3 group AK3 trivial 0
+START r328 xxyXYXy|xxxYXYYXY R316 group r211 trivial 0
+START r329 xxyXyXY|xxYXyXyxy P2 group P2 trivial 0
+START r330 xxxyXXY|xxyxyXYYY P1 group P1 trivial 0
+START r331 xxxyXXY|xyyyXYYYY R140 group r331 trivial 0
+START r332 xxxyxYY|xxyXyxYXY P2 group P2 trivial 0
+START r333 xxyxyXY|xyXyyXYYY R222 group r167 trivial 0
+START r334 xxxyXYY|xyyxYYYXy R24 group r018 trivial 0
+START r335 xxyXy|xyxyyyyxYXY C3 group C3 trivial 0
+START r336 xxyXy|xxyyyyyxYXY C3 group C3 trivial 0
+START r337 xxxyXyy|xxxxyyyXy R9 group r022 trivial 0
+START r338 xxyXXYY|xyxYYYXyy R80 group r041 trivial 0
+START r339 xxyXyXY|xyXYYXYYY R300 group r230 trivial 0
+START r340 xxyxyXY|xyyxYYYXy R59 group r029 trivial 0
+START r341 xxxyXYY|xyXyyXYYY R55 group r230 trivial 0
+START r342 xxyxYXY|xyXyyXYYY R241 group r342 trivial 0
+START r343 xxxyXXy|xyxyxyyXY R41 group r078 trivial 0
+START r344 xxxyXXy|xyxyyxyXY R47 group r020 trivial 1
+START r345 xxxyXXY|xxyyxyXYY R50 group r194 trivial 0
+START r346 xxxyXXY|xxyxyyXYY P2 group P2 trivial 0
+START r347 xxxyXXY|xyxyxyXYY R51 group r160 trivial 0
+START r348 xxyXyXY|xxxYXyXyy R18 group r048 trivial 0
+START r349 xxxyXXy|xyxYXyXYY R132 group r064 trivial 0
+START r350 xxyxyXY|xyyXyXYYY R224 group r350 trivial 0
+START r351 xxxyxyy|xxyXyxYxy AK3 group AK3 trivial 0
+START r352 xxyXyXY|xxxyyXYXY P2 group P2 trivial 0
+START r353 xxyXYXy|xyyxyyXyy R96 group r094 trivial 0
+START r354 xxyXYXy|xyxyyXyyy R93 group r093 trivial 0
+START r355 xxyXyXY|xxYxyXXYY R277 group r029 trivial 0
+START r356 xxyXyXY|xyyXYxYYY R88 group r048 trivial 0
+START r357 xxxyXXY|xyxyXYXYY R50 group r194 trivial 0
+START r358 xxyxYXY|xyyXyXYYY R246 group r358 trivial 0
+START r359 xxxxyXy|xyxyyxYXY R106 group r161 trivial 0
+START r360 xxxxyXy|xxyyyxYXY R105 group r360 trivial 0
+START r361 xxyxyXy|xyXYYYYXy R62 group r057 trivial 0
+START r362 xxxyXyy|xyXYYYYXy R152 group r362 trivial 0
+START r363 xxyXyXY|xxxyyyXXY AK3 group AK3 trivial 0
+START r364 xxxxyyy|xxyxyXYxy R111 group r022 trivial 0
+START r365 xxyXYXy|xyXYYYxyy R80 group r041 trivial 0
+START r366 xxyXYXy|xyxyyXYYY C6 group P1 trivial 0
+START r367 xxyXYXy|xxyyyXYYY R93 group r093 trivial 0
+START r368 xxyxyXy|xyXyXYYYY R62 group r057 trivial 0
+START r369 xxxyXyy|xyyyyXYxY R154 group r369 trivial 0
+START r370 xxxyXYY|xxYxYXyXy R78 group r246 trivial 0
+START r371 xxxyXXY|xyxyXYYxY R52 group r058 trivial 0
+START r372 xxyXYXy|xxyXXyyxY R54 group r027 trivial 0
+START r373 xxyXyXY|xxYXYXYXY AK3 group AK3 trivial 0
+START r374 xxxyXXy|xxyXYYXyy R43 group r161 trivial 0
+START r375 xxxyXXy|xyxyXYYXy R48 group r223 trivial 0
+START r376 xxxxyXy|xyXYxyyxY C4 group C4 trivial 0
+START r377 xxxyXXy|xyXyXyxYY R134 group r104 trivial 0
+START r378 xxyXXYY|xyxyyXYYY R256 group r378 trivial 0
+START r379 xxyxyXY|xyyyXYYxY R211 group r017 trivial 0
+START r380 xxxyXYY|xyxyyXYYY R57 group r230 trivial 0
+START r381 xxyXYXy|xyXYYxyyy R80 group r041 trivial 0
+START r382 xxyXYXy|xyyxyyXYY R58 group r142 trivial 0
+START r383 xxyXYXy|xxyyyyXYY R93 group r093 trivial 0
+START r384 xxyxYXY|xxyXXyxYY C3 group C3 trivial 0
+START r385 xxyXyXY|xxYXYxYXy AK3 group AK3 trivial 0
+START r386 xxyXYXy|xyXyyxYYY R323 group r386 trivial 0
+START r387 xxyXyXY|xyXyyxyyy R9 group r022 trivial 0
+START r388 xxyXyXY|xyyxyyXyy R304 group r388 trivial 0
+START r389 xxyXyXY|xyxyyyXyy R288 group r050 trivial 0
+START r390 xxyXyXY|xxyyyyXyy R276 group r226 trivial 0
+START r391 xxyxYXY|xxYXyxxYY R237 group r391 trivial 0
+START r392 xxyXYXy|xxxxyXXXY AK3 group AK3 trivial 0
+START r393 xxyXy|xyyyyyyxYYY R94 group r129 trivial 0
+START r394 xxxyxyy|xxyXyxyxY R114 group r022 trivial 0
+START r395 xxxxyyy|xxyXyxyxY R113 group r395 trivial 0
+START r396 xxxyXXY|xyxYXYYXy R53 group r053 trivial 0
+START r397 xxyXyXY|xxYXYXYxy AK3 group AK3 trivial 0
+START r398 xxyXXYY|xxyxYXyXy R101 group r239 trivial 0
+START r399 xxyXyXY|xyXyyxYYY R91 group r099 trivial 0
+START r400 xxxyXyy|xyyyXyxYY R154 group r369 trivial 0
+START r401 xxxyXXy|xxyXyyXYY R46 group r031 trivial 0
+START r402 xxxyXXy|xyXyxYXYY R131 group r360 trivial 0
+START r403 xxyxyXY|xxYXyXyxY AK3 group AK3 trivial 0
+START r404 xxxyXYY|xxyxYXYXy AK3 group AK3 trivial 0
+START r405 xxyXYXy|xxyXXyXYY R80 group r041 trivial 0
+START r406 xxxyXXy|xyyyXYYYY R136 group r406 trivial 0
+START r407 xxyxYXY|xxYxYxYxy R9 group r022 trivial 0
+START r408 xxyXYXy|xxxyXyyXY R80 group r041 trivial 0
+START r409 xxyXXYY|xxxyXYYXy AK3 group AK3 trivial 0
+START r410 xxyXYXy|xxxYYXXYY AK3 group AK3 trivial 0
+START r411 xxyXyXY|xyyXYxyyy AK3 group AK3 trivial 0
+START r412 xxyXyXY|xyyxyyyXY AK3 group AK3 trivial 0
+START r413 xxyXyXY|xxxxYXXXy AK3 group AK3 trivial 0
+START r414 xxyxyXY|xxYxYXyXy P2 group P2 trivial 0
+START r415 xxxyXYY|xxYXYXyxy R178 group r167 trivial 0
+START r416 xxxyxYY|xyyxYYYXy R38 group r020 trivial 1
+START r417 xxyxYXY|xxxxYYYXy R229 group r417 trivial 0
+START r418 xxyxYXY|xyyxYYYXy C3 group C3 trivial 0
+START r419 xxxyXXY|xyxyxYYxY R53 group r053 trivial 0
+START r420 xxyXYXy|xxxyXyXYY R58 group r142 trivial 0
+START r421 xxyXYXy|xyyXYYYxY R334 group r421 trivial 0
+START r422 xxyXXYY|xxxyyXyXy R249 group r020 trivial 1
+START r423 xxyxYXY|xxYxYXyXy R9 group r022 trivial 0
+START r424 xxyXyXY|xxYXYXyXy AK3 group AK3 trivial 0
+START r425 xxxxyXy|xxyxYYXyy R103 group r303 trivial 0
+START r426 xxyxyXy|xyyxYYXyy R207 group r020 trivial 1
+START r427 xxyXYXy|xyyXyyXYY R332 group r267 trivial 0
+START r428 xxyXyXY|xyXYYxYYY AK3 group AK3 trivial 0
+START r429 xxyxxYY|xxYXyxyXY R185 group r429 trivial 0
+START r430 xxyXyXY|xyXyyyXYY R18 group r048 trivial 0
+START r431 xxyXXYY|xyyxyyyXy R263 group r020 trivial 1
+START r432 xxyxyxY|xxxxxxxyy C3 group C3 trivial 0
+START r433 xxyXyXY|xxxyXYYXy R91 group r099 trivial 0
+START r434 xxyxYXY|xyyxYYxYY R243 group r434 trivial 0
+START r435 xxyXXYY|xyXyxYYYY R252 group r280 trivial 0
+START r436 xxyXYXy|xyXyyyxYY R323 group r386 trivial 0
+START r437 xxxyXyy|xxYXYXyXY R148 group r437 trivial 0
+START r438 xxyxyXY|xxYXyxyxy AK3 group AK3 trivial 0
+START r439 xxxyXYY|xxYxYxYXy R171 group r159 trivial 0
+START r440 xxxyXXY|xxyxyyxYY P1 group P1 trivial 0
+START r441 xxxyXXY|xxyyxyxYY R51 group r160 trivial 0
+START r442 xxxyXXY|xyxyxyxYY R50 group r194 trivial 0
+START r443 xxxyXYY|xyXYYYxyy AK3 group AK3 trivial 0
+START r444 xxxyXYY|xxYXYxYxy R177 group r020 trivial 1
+START r445 xxxyXXY|xyxYxYXyy R53 group r053 trivial 0
+START r446 xxxyxYY|xyyyXYYxY R36 group r020 trivial 1
+START r447 xxyxxYY|xyyXyXYYY AK3 group AK3 trivial 0
+START r448 xxyXyXY|xxxyyXXYY R20 group r064 trivial 0
+START r449 xxyXyXY|xxyXYXYxy R18 group r048 trivial 0
+START r450 xxyxyXY|xxxYYXyXy R216 group r054 trivial 0
+START r451 xxyXXYY|xyxyyXyyy R255 group r020 trivial 1
+START r452 xxyXyXY|xxyxYXYXy R18 group r048 trivial 0
+START r453 xxyXXYY|xxyXYXYxy R80 group r041 trivial 0
+START r454 xxyxYXY|xyyyXYxYY R247 group r304 trivial 0
+START r455 xxyXYXy|xxyXyxyXY AK3 group AK3 trivial 0
+START r456 xxyXYXy|xxxyyXXyy R54 group r027 trivial 0
+START r457 xxyxyXY|xxxYxyXyy R68 group r029 trivial 0
+START r458 xxxyXYY|xxxYYXYxy R162 group r458 trivial 0
+START r459 xxyXXYY|xyxYYYYXY R262 group r459 trivial 0
+START r460 xxxyXYY|xxYXyXyXY R80 group r041 trivial 0
+START r461 xxyXyXY|xyyXyyXYY R273 group r041 trivial 0
+START r462 xxyXyXY|xxyXYxYXy AK3 group AK3 trivial 0
+START r463 xxyXyXY|xyXYYYxyy R301 group r463 trivial 0
+START r464 xxyXyXY|xyxyyXYYY R287 group r464 trivial 0
+START r465 xxyXyXY|xxyyyXYYY P2 group P2 trivial 0
+START r466 xxxyxyy|xxxyyXyxY R35 group r020 trivial 1
+START r467 xxxxyyy|xxyxyXyxY R110 group r467 trivial 0
+START r468 xxyXYXy|xxyXyXyXY R58 group r142 trivial 0
+START r469 xxyXyXY|xxyXXYYxy R92 group r099 trivial 0
+START r470 xxxyxYY|xxYXyXyxY R124 group r048 trivial 0
+START r471 xxyxYXY|xxYXyXyxY R92 group r099 trivial 0
+START r472 xxyxxYY|xyXYYYXyy R188 group r472 trivial 0
+START r473 xxxyXXY|xyXyxYXYY R52 group r058 trivial 0
+START r474 xxyXyXY|xyXYYxyyy R298 group r474 trivial 0
+START r475 xxyXyXY|xyyxyyXYY R305 group r378 trivial 0
+START r476 xxyXyXY|xyxyyyXYY R289 group r476 trivial 0
+START r477 xxyXyXY|xxyyyyXYY AK3 group AK3 trivial 0
+START r478 xxyXyXY|xxyXYXyxy R18 group r048 trivial 0
+START r479 xxxyxYY|xxYxYXyXy R123 group r196 trivial 0
+START r480 xxyxyXY|xxxYxxyyy R64 group r017 trivial 0
+START r481 xxyxyXY|xxxYxyxyy AK3 group AK3 trivial 0
+START r482 xxyxyXY|xxxYxyyxy R213 group r050 trivial 0
+START r483 xxxyXYY|xxxYYYxxy R55 group r230 trivial 0
+START r484 xxxyXYY|xxxYYxYxy R159 group r484 trivial 0
+START r485 xxyxyXy|xxYxyXXyy R199 group r020 trivial 1
+START r486 xxxyXyy|xxyyXXyxY R143 group r486 trivial 0
+START r487 xxxyXYY|xxYXyyXXY R175 group r160 trivial 0
+START r488 xxyxYXY|xxxYXyxYY R58 group r142 trivial 0
+START r489 xxyXXYY|xyyXYxYYY R270 group r226 trivial 0
+START r490 xxyXyXY|xyyXyxYYY R18 group r048 trivial 0
+START r491 xxyxyXy|xyyXyyxYY R199 group r020 trivial 1
+START r492 xxyXy|xyXYYXYxyyy AK3 group AK3 trivial 0
+START r493 xxxyXXY|xyxYYxYXy R51 group r160 trivial 0
+START r494 xxyXyXY|xxxyXYXYY R90 group r017 trivial 0
+START r495 xxxyXXy|xxyXYxyyy R42 group r239 trivial 0
+START r496 xxyxYXY|xyyyXYYxY R248 group r496 trivial 0
+START r497 xxyXy|xyXYYYXyXYY C3 group C3 trivial 0
+START r498 xxyxyXy|xyxYxyyyy R202 group r179 trivial 0
+START r499 xxxyXyy|xyxyyyyxY R149 group r499 trivial 0
+START r500 xxyXXYY|xyXyyXYYY R254 group r068 trivial 0
+START r501 xxxyxYY|xxyXXYYXy R120 group r458 trivial 0
+START r502 xxxyXXY|xyxYXYxyy R52 group r058 trivial 0
+START r503 xxyXYXy|xxyyXXyxY R97 group r097 trivial 0
+START r504 xxyxyXy|xxxyyXYXy AK3 group AK3 trivial 0
+START r505 xxxyXyy|xxyXYXyxy R54 group r027 trivial 0
+START r506 xxyXyXY|xyXYYYXYY R303 group r017 trivial 0
+START r507 xxxyXXY|xyxyyxYXY P1 group P1 trivial 0
+START r508 xxxyXXY|xxyXyxYYY R52 group r058 trivial 0
+START r509 xxyxyXY|xxyyxyxxY AK3 group AK3 trivial 0
+START r510 xxyxyXY|xyyyyxYxY R225 group r510 trivial 0
+START r511 xxxyXYY|xyxyxYYYY R179 group r511 trivial 0
+START r512 xxyxYXY|xxYxyXyXY R18 group r048 trivial 0
+START r513 xxyXyXY|xyyyyXYxY R24 group r018 trivial 0
+START r514 xxxyxyy|xyyyyxYxY R114 group r022 trivial 0
+START r515 xxxxyyy|xyyyyxYxY C3 group C3 trivial 0
+START r516 xxyXyXY|xxxYXyyXy R64 group r017 trivial 0
+START r517 xxyXYXy|xxYXyXYXY C3 group C3 trivial 0
+START r518 xxyxyxY|xxyXXYYXy R191 group r020 trivial 1
+START r519 xxxyXYY|xxYXYxyxY R176 group r078 trivial 0
+START r520 xxyxyXY|xyxYYYXyy R221 group r220 trivial 0
+START r521 xxxyXYY|xyyXyXYYY R24 group r018 trivial 0
+START r522 xxyXYXy|xxxYXYXYY R80 group r041 trivial 0
+START r523 xxyXy|xyyxYYXyXYY AK3 group AK3 trivial 0
+START r524 xxxyXXy|xyyyyyxYY R137 group r524 trivial 0
+START r525 xxxxyyy|xxyxYxyXy R112 group r525 trivial 0
+START r526 xxyXy|xyXYxyyyyxY C3 group C3 trivial 0
+START r527 xxyxxYY|xyXyyXYYY AK3 group AK3 trivial 0
+START r528 xxxyXYY|xxYxYXYxy R173 group r528 trivial 0
+START r529 xxyxYXY|xxxYYxYxy P1 group P1 trivial 0
+START r530 xxxyXyy|xxyxyyXXY R142 group r020 trivial 1
+START r531 xxyxYXY|xyxYYYXyy P2 group P2 trivial 0
+START r532 xxyXy|xyXYYXyXYYY C3 group C3 trivial 0
+START r533 xxyxyXy|xyxYYXyyy R203 group r020 trivial 1
+START r534 xxxyXYY|xyyXyxYYY R80 group r041 trivial 0
+START r535 xxyXy|xxyyyXXYYYY AK3 group AK3 trivial 0
+START r536 xxyxxYY|xxyXYXYXy R183 group r094 trivial 0
+START r537 xxyxyxY|xyyyXYxYY R196 group r020 trivial 1
+START r538 xxyxyxY|xxxYYXyXy R190 group r020 trivial 1
+START r539 xxyXyXY|xxyyXXyXy R9 group r022 trivial 0
+START r540 xxxxyyy|xxxyXYxyy AK3 group AK3 trivial 0
+START r541 xxyXyXY|xxyxYXyXy R272 group r029 trivial 0
+START r542 xxxyXXy|xyXyyxYXY R49 group r126 trivial 0
+START r543 xxyXYXy|xxxyyXyXY R316 group r211 trivial 0
+START r544 xxyXYXy|xyXyyXyyy R324 group r020 trivial 1
+START r545 xxyXYXy|xxxyXyyXy R94 group r129 trivial 0
+START r546 xxyXXYY|xxyXYxYXy R58 group r142 trivial 0
+START r547 xxyxyXY|xxYYYXyyy R219 group r547 trivial 0
+START r548 xxxyXYY|xxYYYXyyy R78 group r246 trivial 0
+START r549 xxyXXYY|xyxYYXyyy R259 group r549 trivial 0
+START r550 xxyXYXy|xxYYXYYYY R318 group r550 trivial 0
+START r551 xxyXyXY|xxYXyxyXy AK3 group AK3 trivial 0
+START r552 xxxyXXY|xxyxYYYXy R50 group r194 trivial 0
+START r553 xxyXy|xyxYxyyyyXY C3 group C3 trivial 0
+START r554 xxxyXYY|xxxYYXyXy R161 group r554 trivial 0
+START r555 xxyXyXY|xxxyyXXyy R271 group r196 trivial 0
+START r556 xxyxYXY|xxYYYXyyy R238 group r556 trivial 0
+START r557 xxyXXYY|xxxyXYYXY R9 group r022 trivial 0
+START r558 xxyxxYY|xxYxyXyXY R184 group r017 trivial 0
+START r559 xxxyXXY|xxyxYYXyy P1 group P1 trivial 0
+START r560 xxxyXYY|xxyyXXYXY R168 group r560 trivial 0
+START r561 xxyxYXY|xxxxYYYxy R228 group r561 trivial 0
+START r562 xxxxyXy|xyxyxyyxY R102 group r222 trivial 0
+START r563 xxxxyXy|xyxyyxyxY R104 group r126 trivial 0
+START r564 xxxxyXy|xxyyxyyxY R104 group r126 trivial 0
+START r565 xxxxyXy|xxyyyxyxY R104 group r126 trivial 0
+START r566 xxxxyXy|xxyxyyyxY R102 group r222 trivial 0
+START r567 xxxxyXy|xxxyyyyxY R32 group r104 trivial 0
+START r568 xxxxyXy|xxyyyyxxY R102 group r222 trivial 0
+START r569 xxyxyXy|xyyxyyyxY R205 group r027 trivial 0
+START r570 xxyxyXy|xyxyyyyxY C3 group C3 trivial 0
+START r571 xxyxyXy|xxyyyyyxY R198 group r571 trivial 0
+START r572 xxyXYXy|xxyXyxYXY C3 group C3 trivial 0
+START r573 xxxyxYY|xxyXyXXYY R36 group r020 trivial 1
+START r574 xxyxyXY|xxxxYXyyy R210 group r574 trivial 0
+START r575 xxxyXYY|xxYxYXyxY R172 group r029 trivial 0
+START r576 xxxyXYY|xxxxYYYXy R156 group r058 trivial 0
+START r577 xxxyXYY|xxYxxYYXy R169 group r304 trivial 0
+START r578 xxxyXYY|xxxYYXyxY R60 group r159 trivial 0
+START r579 xxyXYXy|xxyXyXYxY R80 group r041 trivial 0
+START r580 xxyXyXY|xxYYXyyyy R280 group r580 trivial 0
+START r581 xxyXYXy|xxyyyXyyy C6 group P1 trivial 0
+START r582 xxyXy|xyyyyXYYYYY R24 group r018 trivial 0
+START r583 xxxyXYY|xxyXyXYxY R58 group r142 trivial 0
+START r584 xxyXyXY|xxxYXYYXy R273 group r041 trivial 0
+START r585 xxyXyXY|xxyyXXYXy R274 group r585 trivial 0
+START r586 xxyXYXy|xyXyxYYYY R320 group r586 trivial 0
+START r587 xxxyXyy|xxyXXYxyy AK3 group AK3 trivial 0
+START r588 xxyXyXY|xxYXYxyXy AK3 group AK3 trivial 0
+START r589 xxyXyXY|xyxYXYYYY R292 group r312 trivial 0
+START r590 xxyXYXy|xyXYYYYXy R94 group r129 trivial 0
+START r591 xxyXyXY|xxYYYYYXy R285 group r591 trivial 0
+START r592 xxxyXXy|xyxyXyyxY R43 group r161 trivial 0
+START r593 xxxyXXy|xxyyXyyxY R48 group r223 trivial 0
+START r594 xxyxyXY|xxxYXyxyy P2 group P2 trivial 0
+START r595 xxyxyXY|xxxYXyyxy R215 group r054 trivial 0
+START r596 xxxyXYY|xxxYYxYXy R160 group r560 trivial 0
+START r597 xxxyXYY|xxxYxYYXy R158 group r342 trivial 0
+START r598 xxyXy|xyxyxyxyyyy AK3 group AK3 trivial 0
+START r599 xxyXy|xxxyyxyyyyy C3 group C3 trivial 0
+START r600 xxyXy|xxxyxyyyyyy C3 group C3 trivial 0
+START r601 xxyXyXY|xxYXYXYxY AK3 group AK3 trivial 0
+START r602 xxxyXXY|xxyXYYYXy R51 group r160 trivial 0
+START r603 xxyxYXY|xxxYXyyXY R74 group r057 trivial 0
+START r604 xxxyxYY|xxYXyXyXY R125 group r129 trivial 0
+START r605 xxyxxYY|xxYXyXyXY R186 group r097 trivial 0
+START r606 xxyxYXY|xxYXyXyXY R54 group r027 trivial 0
+START r607 xxxyXXy|xxyXyyyxY R48 group r223 trivial 0
+START r608 xxxyXXY|xyxyXyxYY R50 group r194 trivial 0
+START r609 xxyxYXY|xxYYYYxyy R239 group r609 trivial 0
+START r610 xxyXXYY|xyXyxyyyy R249 group r020 trivial 1
+START r611 xxyXXYY|xyyXyxyyy R267 group r020 trivial 1
+START r612 xxxxyXy|xxyXYYxyy R30 group r064 trivial 0
+START r613 xxyxyXy|xyyXYYYXY R208 group r048 trivial 0
+START r614 xxxyXXY|xxyXyyxYY R53 group r053 trivial 0
+START r615 xxxyXXY|xyxyxYYXY P1 group P1 trivial 0
+START r616 xxxyXXy|xyXyXYYxY R135 group r155 trivial 0
+START r617 xxxyXXy|xxyxyXyyy P2 group P2 trivial 0
+START r618 xxyXYXy|xyXyyyXyy R9 group r022 trivial 0
+START r619 xxxyXXY|xyxYYxyXy R53 group r053 trivial 0
+START r620 xxyXyXY|xxyXXYXyy R24 group r018 trivial 0
+START r621 xxyXYXy|xxyXXyxYY R94 group r129 trivial 0
+START r622 xxyXYXy|xxyXyXXYY C6 group P1 trivial 0
+START r623 xxyxyxY|xxxYXyyXY R189 group r020 trivial 1
+START r624 xxxyxYY|xxxYXYXyy R118 group r064 trivial 0
+START r625 xxyxYXY|xxyXYxxYY AK3 group AK3 trivial 0
+START r626 xxyXYXy|xyyXyyyxY R333 group r626 trivial 0
+START r627 xxyXYXy|xyyXyXYYY R329 group r627 trivial 0
+START r628 xxyXyXY|xxyXXyyxy AK3 group AK3 trivial 0
+START r629 xxxyXYY|xyyXYYYXy R56 group r020 trivial 1
+START r630 xxyXYXy|xxyyXXyXY R58 group r142 trivial 0
+START r631 xxyxyXY|xyxYYxyyy R220 group r196 trivial 0
+START r632 xxyXy|xxyxyyyyXYY AK3 group AK3 trivial 0
+START r633 xxyXy|xxyyyyxyXYY AK3 group AK3 trivial 0
+START r634 xxyXyXY|xxyXYxyXy AK3 group AK3 trivial 0
+START r635 xxyXyXY|xyXYYYYXy R285 group r591 trivial 0
+START r636 xxyXyXY|xxYXYYYYY R279 group r020 trivial 1
+START r637 xxyXYXy|xxxyXXyyy R94 group r129 trivial 0
+START r638 xxxyXYY|xxyXYxxYY AK3 group AK3 trivial 0
+START r639 xxyXyXY|xyxYYYXYY R296 group r639 trivial 0
+START r640 xxyxyXY|xxxxYXXXy AK3 group AK3 trivial 0
+START r641 xxyXyXY|xyyyXyyXy R9 group r022 trivial 0
+START r642 xxyxYxy|xxxxyXXXY AK3 group AK3 trivial 0
+START r643 xxxyXYY|xxxYYxyXY R58 group r142 trivial 0
+START r644 xxyXyXY|xxYYYYXYY R24 group r018 trivial 0
+START r645 xxyxyxY|xxYxyyXXY R192 group r645 trivial 0
+START r646 xxyXYXy|xxxxyXXXy C3 group C3 trivial 0
+START r647 xxyXXYY|xyyxYYYXy R265 group r647 trivial 0
+START r648 xxyXy|xyxyXYYYXyy C3 group C3 trivial 0
+START r649 xxyXy|xyXYYYXyxyy C3 group C3 trivial 0
+START r650 xxyXYXy|xyXYYYXyy R54 group r027 trivial 0
+START r651 xxyxYXY|xyxyxYYYY R74 group r057 trivial 0
+START r652 xxyxYXY|xxyyxYYYY R74 group r057 trivial 0
+START r653 xxxyXYY|xxYXYXyXy R158 group r342 trivial 0
+START r654 xxyxyXY|xxxyyyxxY R212 group AK3 trivial 0
+START r655 xxxyXYY|xxyxxYYxY R163 group r020 trivial 1
+START r656 xxxyXYY|xxyxxYxYY AK3 group AK3 trivial 0
+START r657 xxyXy|xyxyXYxyyyy AK3 group AK3 trivial 0
+START r658 xxxyXXY|xyxyXYxYY R50 group r194 trivial 0
+START r659 xxyXXYY|xyXyyyxYY R101 group r239 trivial 0
+START r660 xxyXYXy|xxYYYXYYY R319 group r660 trivial 0
+START r661 xxxyXXY|xxxYYXyyy P2 group P2 trivial 0
+START r662 xxyXy|xyxyXYYxyyy AK3 group AK3 trivial 0
+START r663 xxxyXYY|xxYxyxxYY R56 group r020 trivial 1
+START r664 xxyXyXY|xyyyXyyxY AK3 group AK3 trivial 0
+START r665 xxxyXYY|xxyXyXYXY R59 group r029 trivial 0
+START r666 xxyXyXY|xyxYYYYXy R297 group r296 trivial 0
+START r667 xxxyXYY|xxxYXyyXY AK3 group AK3 trivial 0
+START r668 xxyXy|xxyxyyyyyXY AK3 group AK3 trivial 0
+START r669 xxyXy|xxyyyyyxyXY AK3 group AK3 trivial 0
+START r670 xxxxyXy|xxYxyyyXY C4 group C4 trivial 0
+START r671 xxxyXYY|xxYxYxYxy R9 group r022 trivial 0
+START r672 xxyXyXY|xyyXyyyxY R82 group P2 trivial 0
+START r673 xxyXyXY|xxxyXXYYY R88 group r048 trivial 0
+START r674 xxyXXYY|xxyXYXYXy R58 group r142 trivial 0
+START r675 xxyXXYY|xyxyyyyXY R258 group r675 trivial 0
+START r676 xxyXyXY|xyxyyXyyy R286 group r676 trivial 0
+START r677 xxyXyXY|xxyyyXyyy R275 group r233 trivial 0
+START r678 xxyXyXY|xyXyyXYYY R24 group r018 trivial 0
+START r679 xxyXYXy|xyyxYYXYY R97 group r097 trivial 0
+START r680 xxyxyXY|xxxyyXXYY R211 group r017 trivial 0
+START r681 xxxyXXY|xyXyxyXYY R52 group r058 trivial 0
+START r682 xxxyXYY|xxYxyXyXY R92 group r099 trivial 0
+START r683 xxyXyXY|xyXyxYYYY R24 group r018 trivial 0
+START r684 xxyXyXY|xxxyXYXyy R89 group r068 trivial 0
+START r685 xxxyXYY|xxYXyXyxY R24 group r018 trivial 0
+START r686 xxxyXYY|xxyyXXYxY R167 group r686 trivial 0
+START r687 xxyxYXY|xxxYYxyXY P2 group P2 trivial 0
+START r688 xxyXyXY|xyyxYYYXy R299 group r688 trivial 0
+START r689 xxyXYXy|xyXyXyyyy R321 group r050 trivial 0
+START r690 xxyXYXy|xxxyXyXyy R97 group r097 trivial 0
+START r691 xxyXXYY|xyXyyxYYY R58 group r142 trivial 0
+START r692 xxyxyXY|xxYYxyyyy R218 group r692 trivial 0
+START r693 xxxyXYY|xxYXyxyXY AK3 group AK3 trivial 0
+START r694 xxyXy|xyyyyyyyxYY R74 group r057 trivial 0
+START r695 xxyXYXy|xyXyyXYYY R325 group r695 trivial 0
+START r696 xxxyxyy|xyxYYxyyy R117 group r020 trivial 1
+START r697 xxxyXYY|xyyyXYxYY R92 group r099 trivial 0
+START r698 xxxyXYY|xyyyXYYxY AK3 group AK3 trivial 0
+START r699 xxxyXYY|xxyyyXYYY R58 group r142 trivial 0
+START r700 xxyXyXY|xyyxYYXyy R307 group r647 trivial 0
+START r701 xxxyxYY|xyXyyxYYY R37 group r020 trivial 1
+START r702 xxyXyXY|xxYYYXYYY R283 group r226 trivial 0
+START r703 xxyxYXY|xyXyyxYYY R240 group r179 trivial 0
+START r704 xxyXXYY|xyxyyyyXy R257 group r304 trivial 0
+START r705 xxxyxYY|xxyXYxYXy R121 group r020 trivial 1
+START r706 xxyxxYY|xxyXYxYXy R182 group r706 trivial 0
+START r707 xxyxyXY|xxyXXYYxy AK3 group AK3 trivial 0
+START r708 xxxyXYY|xxYxyyXXY R170 group r708 trivial 0
+START r709 xxxxyyy|xxyxyxyXY R108 group r029 trivial 0
+START r710 xxyXYXy|xyXyXYYYY R322 group r275 trivial 0
+START r711 xxyxYXY|xxyyyXYYY R18 group r048 trivial 0
+START r712 xxyXyXY|xxxYYXXyy AK3 group AK3 trivial 0
+START r713 xxxyXXY|xxyxYYYxy R52 group r058 trivial 0
+START r714 xxxyXyy|xxYxyyXXy R146 group r714 trivial 0
+START r715 xxyXyXY|xyXYYYxYY AK3 group AK3 trivial 0
+START r716 xxyXYXy|xyXyyyyxY R320 group r586 trivial 0
+START r717 xxxyXYY|xxyXXyxYY AK3 group AK3 trivial 0
+START r718 xxyXyXY|xxYXYXyxy AK3 group AK3 trivial 0
+START r719 xxyXyXY|xyyxYYXYY R308 group r719 trivial 0
+START r720 xxxyXXY|xxyXyyXYY R52 group r058 trivial 0
+START r721 xxxyXXY|xyxyXYYXY P2 group P2 trivial 0
+START r722 xxyXy|xyXYYYXyyxY AK3 group AK3 trivial 0
+START r723 xxxyXYY|xxxxyXXXY AK3 group AK3 trivial 0
+START r724 xxxxyXy|xxyxyyXYY R101 group r239 trivial 0
+START r725 xxxxyXy|xxxyyyXYY R30 group r064 trivial 0
+START r726 xxyxyXy|xyXYYxyyy P2 group P2 trivial 0
+START r727 xxyxyXy|xyyxyyXYY R204 group r020 trivial 1
+START r728 xxyxyXy|xyxyyyXYY AK3 group AK3 trivial 0
+START r729 xxyxyXy|xxyyyyXYY P2 group P2 trivial 0
+START r730 xxxyXyy|xyyXYYYXY R147 group r299 trivial 0
+START r731 xxxyXyy|xyxYYXyyy R151 group r731 trivial 0
+START r732 xxyxYXY|xxxxxYXXY C3 group C3 trivial 0
+START r733 xxyXy|xxYxyyyyyXY C3 group C3 trivial 0
+START r734 xxyxYXY|xyyxYYYxY R244 group r734 trivial 0
+START r735 xxyXXYY|xyxYYYYXy R261 group r735 trivial 0
+START r736 xxxyxYY|xxYXYXyXy R128 group r020 trivial 1
+START r737 xxyxyxY|xyXYYYxyy R191 group r020 trivial 1
+START r738 xxxxyXy|xyxyxyXYY R101 group r239 trivial 0
+START r739 xxyXyXY|xyyyXYYxY R315 group r226 trivial 0
+START r740 xxyxYXY|xxYxyxxYY R92 group r099 trivial 0
+START r741 xxyXyXY|xyyyyXyXy AK3 group AK3 trivial 0
+START r742 xxyXYXy|xyXYYXyyy R94 group r129 trivial 0
+START r743 xxyXYXy|xyyXyyxYY R330 group r743 trivial 0
+START r744 xxyxYXY|xyyXyxYYY R245 group r744 trivial 0
+START r745 xxxyXXy|xyXyXYxYY R132 group r064 trivial 0
+START r746 xxxyXYY|xxyxYYXXy R166 group r020 trivial 1
+START r747 xxyXXYY|xyyXyyyXY R269 group r255 trivial 0
+START r748 xxyXyXY|xxyxyyXXy R9 group r022 trivial 0
+START r749 xxyXyXY|xxxyyyXXy AK3 group AK3 trivial 0
+START r750 xxyxyXY|xxyxxYXyy R68 group r029 trivial 0
+START r751 xxyXyXY|xyXyyyxYY R18 group r048 trivial 0
+START r752 xxxyxYY|xxxyXYYXy R38 group r020 trivial 1
+START r753 xxyxxYY|xxxyXYYXy R180 group r753 trivial 0
+START r754 xxyXYXy|xxYXyxYXY AK3 group AK3 trivial 0
+START r755 xxxyXXy|xxyXYYYXy R44 group r222 trivial 0
+START r756 xxxyXXY|xxyyxYXYY R51 group r160 trivial 0
+START r757 xxxyXXY|xyxyxYXYY R51 group r160 trivial 0
+START r758 xxyxyXy|xxYxyyyyy R200 group r744 trivial 0
+START r759 xxxyXyy|xxyyyyyxY R145 group r231 trivial 0
+START r760 xxyxyxY|xxYXYXyXy R9 group r022 trivial 0
+START r761 xxxxyxy|xyyyyxYYY AK3 group AK3 trivial 0
+START r762 xxxyxYY|xxyXXyXYY R9 group r022 trivial 0
+START r763 xxxyXyy|xxxYXyyXy R9 group r022 trivial 0
+START r764 xxyXYXy|xxYxyXyXY R24 group r018 trivial 0
+START r765 xxyXXYY|xyyxYYYXY R266 group r765 trivial 0
+START r766 xxxxyXy|xyyyyxYYY R107 group r766 trivial 0
+START r767 xxxyXXy|xyxyyXyxY R131 group r360 trivial 0
+START r768 xxxyXXy|xyXyxyyxY R131 group r360 trivial 0
+START r769 xxxyXXy|xxyyyXyxY C4 group C4 trivial 0
+START r770 xxyxYXY|xxxyxxYYY C3 group C3 trivial 0
+START r771 xxyxyXY|xxxyXyXYY AK3 group AK3 trivial 0
+START r772 xxyxYXY|xxxYxYYxy R230 group r645 trivial 0
+START r773 xxyXyXY|xyyXYYYXy R313 group r463 trivial 0
+START r774 xxyXYXy|xyyXyXyyy R328 group r774 trivial 0
+START r775 xxyXyXY|xxyXXYxyy R24 group r018 trivial 0
+START r776 xxyXyXY|xxyyXXyxy R82 group P2 trivial 0
+START r777 xxyXyXY|xxxyXXyyy AK3 group AK3 trivial 0
+START r778 xxxyXXY|xxyyXYYxy R53 group r053 trivial 0
+START r779 xxxyxYY|xxyxyXXYY R38 group r020 trivial 1
+START r780 xxxyxYY|xxyXYXYxy R9 group r022 trivial 0
+START r781 xxyxyXY|xxxxYxyyy R209 group r781 trivial 0
+START r782 xxxyXYY|xxYxYxyxY C3 group C3 trivial 0
+START r783 xxxyXYY|xxxxYYYxy R155 group r239 trivial 0
+START r784 xxyXyXY|xxYXyXyXy AK3 group AK3 trivial 0
+START r785 xxyxxYY|xxyxYXYXy AK3 group AK3 trivial 0
+START r786 xxyXYXy|xyyXyyXyy R331 group r472 trivial 0
+START r787 xxxyXXY|xxyyxYYXy R50 group r194 trivial 0
+START r788 xxxyXXY|xyxyxYYXy R52 group r058 trivial 0
+START r789 xxyXyXY|xyxyXYYYY R285 group r591 trivial 0
+START r790 xxxxyXy|xxyxYxyyy R32 group r104 trivial 0
+START r791 xxyxyXy|xyyxYxyyy R206 group r231 trivial 0
+START r792 xxxyXyy|xyyxyyyxY R153 group r499 trivial 0
+START r793 xxyXyXY|xyyxYYYXY R309 group r474 trivial 0
+START r794 xxxyXXY|xxyyxYYxy R52 group r058 trivial 0
+START r795 xxyXyXY|xyyXyyxYY R64 group r017 trivial 0
+START r796 xxyXyXY|xxYYXYYYY R281 group r233 trivial 0
+START r797 xxyXyXY|xyXYYXyyy R299 group r688 trivial 0
+START r798 xxxyxYY|xyXYYYxyy R9 group r022 trivial 0
+START r799 xxyxxYY|xyXYYYxyy R187 group r388 trivial 0
+START r800 xxyxxYY|xyxyyXYYY R187 group r388 trivial 0
+START r801 xxyXyXY|xxyXXYYXy R18 group r048 trivial 0
+START r802 xxyXXYY|xxyxYXYXy R254 group r068 trivial 0
+START r803 xxyXyXY|xxxYYXYXy P2 group P2 trivial 0
+START r804 xxxyxYY|xxyXXYYxy R119 group r804 trivial 0
+START r805 xxyXyXY|xxyxyXYXy P2 group P2 trivial 0
+START r806 xxyXyXY|xxxyyXYXy R272 group r029 trivial 0
+START r807 xxxyXXY|xxyXYYXyy P2 group P2 trivial 0
+START r808 xxxyXXy|xyXYYXyxY R135 group r155 trivial 0
+START r809 xxxyxYY|xxyXYYXXy R122 group r020 trivial 1
+START r810 xxxyXyy|xxyxyXYXy R141 group r231 trivial 0
+START r811 xxxyXXY|xyxyxYxYY R51 group r160 trivial 0
+START r812 xxxyXYY|xxYXyxxYY R57 group r230 trivial 0
+START r813 xxxyXYY|xxxYXyxYY AK3 group AK3 trivial 0
+START r814 xxxyXXy|xyyyyyyxY R138 group r814 trivial 0
+START r815 xxxyXXY|xxyxYYxyy P2 group P2 trivial 0
+START r816 xxyXyXY|xxYXyyyyy R278 group r020 trivial 1
+START r817 xxyXy|xyXYYXyyyxY AK3 group AK3 trivial 0
+START r818 xxyxxYY|xyXyyxYYY R183 group r094 trivial 0
+START r819 xxxyXXy|xyxyXYYXY R46 group r031 trivial 0
+START r820 xxyXyXY|xxYYYYXyy R284 group r820 trivial 0
+START r821 xxyXyXY|xyyXYYYxY R312 group r233 trivial 0
+START r822 xxyXyXY|xyyXyyXyy AK3 group AK3 trivial 0
+START r823 xxyXyXY|xyyyXYxYY R92 group r099 trivial 0
+START r824 xxxyXXY|xyyyxYYYY R139 group r824 trivial 0
+START r825 xxxyXXY|xyxyyXYXY P2 group P2 trivial 0
+START r826 xxxyXXY|xxyXyXYYY R53 group r053 trivial 0
+START r827 xxxyXyy|xxYXyxyXy AK3 group AK3 trivial 0
+START r828 xxyXYXy|xxyXXyyXY R80 group r041 trivial 0
+START r829 xxyXyXY|xxxYYXyXy R20 group r064 trivial 0
+START r830 xxyXXYY|xyyxyyyXY R264 group r830 trivial 0
+START r831 xxyxYXY|xxYXyyXXY R75 group r231 trivial 0
+START r832 xxxyXyy|xyyxYxyyy R141 group r231 trivial 0
+START r833 xxxyXyy|xyxYxyyyy R150 group r833 trivial 0
+START r834 xxxyXyy|xxYxyyyyy R54 group r027 trivial 0
+START r835 xxyXy|xyXYYXYYYXy C3 group C3 trivial 0
+START r836 xxyXyXY|xyxYYXyyy R293 group r836 trivial 0
+START r837 xxyxyxY|xyyXyxYYY R189 group r020 trivial 1
+START r838 xxyXyXY|xxyXYXYXy R80 group r041 trivial 0
+GROUP AK3 size 8078795 starts 163 trivial 0: AK3(AK3) r001(AK3) r002(AK3) r005(AK3) r006(AK3) r011(AK3) r013(AK3) r016(AK3) r021(AK3) r025(AK3) r034(AK3) r035(AK3) ...
+GROUP P1 size 1726550 starts 20 trivial 0: P1(P1) C6(C6) r010(P1) r014(C6) r026(P1) r030(R28) r062(P1) r192(C6) r205(C6) r281(P1) r298(P1) r330(P1) ...
+GROUP P2 size 2147573 starts 43 trivial 0: P2(P2) r009(P2) r012(P2) r024(R86) r028(P2) r033(P2) r040(P2) r044(P2) r059(P2) r066(P2) r087(P2) r088(P2) ...
+GROUP C3 size 5955106 starts 64 trivial 0: C3(C3) r003(C3) r004(C3) r008(C3) r015(C3) r019(C3) r036(C3) r038(C3) r045(C3) r065(C3) r074(C3) r076(C3) ...
+GROUP C4 size 252825 starts 6 trivial 0: C4(C4) r007(C4) r310(C4) r376(C4) r670(C4) r769(C4)
+GROUP r017 size 340204 starts 13 trivial 0: r017(R64) r047(R16) r079(R90) r086(R16) r173(R16) r379(R211) r480(R64) r494(R90) r506(R303) r516(R64) r558(R184) r680(R211) ...
+GROUP r018 size 1721001 starts 18 trivial 0: r018(R24) r075(R24) r085(R24) r124(R24) r133(R24) r271(R24) r323(R24) r334(R24) r513(R24) r521(R24) r582(R24) r620(R24) ...
+GROUP r020 size 113053608 starts 58 trivial 1: r020(R73) r023(R35) r037(R38) r077(R47) r102(R36) r121(R37) r153(R61) r176(R56) r178(R38) r193(R8) r238(R13) r253(R194) ...
+GROUP r022 size 923542 starts 37 trivial 0: r022(R9) r061(R9) r072(R9) r112(R9) r116(R9) r118(R9) r119(R9) r125(R22) r147(R22) r149(R9) r165(R9) r169(R9) ...
+GROUP r027 size 1409845 starts 11 trivial 0: r027(R54) r043(R54) r109(R54) r251(R54) r372(R54) r456(R54) r505(R54) r569(R205) r606(R54) r650(R54) r834(R54)
+GROUP r029 size 444614 starts 16 trivial 0: r029(R14) r073(R14) r158(R68) r181(R14) r248(R59) r250(R68) r274(R59) r340(R59) r355(R277) r457(R68) r541(R272) r575(R172) ...
+GROUP r031 size 248358 starts 4 trivial 0: r031(R46) r324(R46) r401(R46) r819(R46)
+GROUP r032 size 137230 starts 3 trivial 0: r032(R40) r294(R40) r325(R40)
+GROUP r041 size 2844899 starts 19 trivial 0: r041(R80) r128(R80) r152(R25) r187(R80) r189(R80) r338(R80) r365(R80) r381(R80) r405(R80) r408(R80) r453(R80) r460(R80) ...
+GROUP r048 size 702420 starts 21 trivial 0: r048(R18) r082(R18) r127(R18) r144(R88) r204(R18) r241(R18) r258(R18) r348(R18) r356(R88) r430(R18) r449(R18) r452(R18) ...
+GROUP r050 size 249128 starts 6 trivial 0: r050(R21) r278(R214) r326(R164) r389(R288) r482(R213) r689(R321)
+GROUP r053 size 1001427 starts 11 trivial 0: r053(R53) r103(R53) r256(R53) r302(R53) r396(R53) r419(R53) r445(R53) r614(R53) r619(R53) r778(R53) r826(R53)
+GROUP r054 size 220272 starts 4 trivial 0: r054(R23) r309(R291) r450(R216) r595(R215)
+GROUP r057 size 1622042 starts 11 trivial 0: r057(R62) r216(R74) r252(R74) r284(R74) r313(R74) r361(R62) r368(R62) r603(R74) r651(R74) r652(R74) r694(R74)
+GROUP r058 size 545673 starts 12 trivial 0: r058(R52) r218(R52) r371(R52) r473(R52) r502(R52) r508(R52) r576(R156) r681(R52) r713(R52) r720(R52) r788(R52) r794(R52)
+GROUP r064 size 538494 starts 10 trivial 0: r064(R20) r154(R30) r156(R30) r349(R132) r448(R20) r612(R30) r624(R118) r725(R30) r745(R132) r829(R20)
+GROUP r068 size 267621 starts 6 trivial 0: r068(R17) r163(R89) r263(R311) r500(R254) r684(R89) r802(R254)
+GROUP r078 size 178944 starts 4 trivial 0: r078(R41) r266(R41) r343(R41) r519(R176)
+GROUP r093 size 414765 starts 4 trivial 0: r093(R93) r354(R93) r367(R93) r383(R93)
+GROUP r094 size 257255 starts 4 trivial 0: r094(R96) r353(R96) r536(R183) r818(R183)
+GROUP r097 size 1260988 starts 5 trivial 0: r097(R97) r503(R97) r605(R186) r679(R97) r690(R97)
+GROUP r099 size 315570 starts 10 trivial 0: r099(R92) r148(R91) r399(R91) r433(R91) r469(R92) r471(R92) r682(R92) r697(R92) r740(R92) r823(R92)
+GROUP r104 size 417569 starts 5 trivial 0: r104(R32) r322(R32) r377(R134) r567(R32) r790(R32)
+GROUP r126 size 103373 starts 5 trivial 0: r126(R49) r542(R49) r563(R104) r564(R104) r565(R104)
+GROUP r129 size 2746909 starts 10 trivial 0: r129(R94) r171(R94) r285(R125) r393(R94) r545(R94) r590(R94) r604(R125) r621(R94) r637(R94) r742(R94)
+GROUP r142 size 2842428 starts 18 trivial 0: r142(R58) r175(R58) r217(R58) r224(R27) r235(R58) r254(R58) r279(R58) r382(R58) r420(R58) r468(R58) r488(R58) r546(R58) ...
+GROUP r155 size 129667 starts 3 trivial 0: r155(R31) r616(R135) r808(R135)
+GROUP r159 size 76378 starts 3 trivial 0: r159(R60) r439(R171) r578(R60)
+GROUP r160 size 501317 starts 13 trivial 0: r160(R51) r213(R51) r240(R51) r301(R51) r318(R51) r347(R51) r441(R51) r487(R175) r493(R51) r602(R51) r756(R51) r757(R51) ...
+GROUP r161 size 298442 starts 4 trivial 0: r161(R43) r359(R106) r374(R43) r592(R43)
+GROUP r167 size 241110 starts 3 trivial 0: r167(R77) r333(R222) r415(R178)
+GROUP r179 size 157706 starts 3 trivial 0: r179(R72) r498(R202) r703(R240)
+GROUP r194 size 568612 starts 12 trivial 0: r194(R50) r195(R50) r212(R50) r283(R50) r317(R50) r345(R50) r357(R50) r442(R50) r552(R50) r608(R50) r658(R50) r787(R50)
+GROUP r196 size 196405 starts 5 trivial 0: r196(R79) r243(R65) r479(R123) r555(R271) r631(R220)
+GROUP r211 size 1249459 starts 3 trivial 0: r211(R26) r328(R316) r543(R316)
+GROUP r220 size 171906 starts 2 trivial 0: r220(R66) r520(R221)
+GROUP r222 size 440849 starts 5 trivial 0: r222(R44) r562(R102) r566(R102) r568(R102) r755(R44)
+GROUP r223 size 337621 starts 4 trivial 0: r223(R48) r375(R48) r593(R48) r607(R48)
+GROUP r226 size 196874 starts 5 trivial 0: r226(R87) r390(R276) r489(R270) r702(R283) r739(R315)
+GROUP r230 size 157840 starts 7 trivial 0: r230(R57) r237(R55) r339(R300) r341(R55) r380(R57) r483(R55) r812(R57)
+GROUP r231 size 161575 starts 6 trivial 0: r231(R75) r759(R145) r791(R206) r810(R141) r831(R75) r832(R141)
+GROUP r233 size 173268 starts 4 trivial 0: r233(R85) r677(R275) r796(R281) r821(R312)
+GROUP r239 size 361932 starts 7 trivial 0: r239(R42) r398(R101) r495(R42) r659(R101) r724(R101) r738(R101) r783(R155)
+GROUP r246 size 84332 starts 3 trivial 0: r246(R78) r370(R78) r548(R78)
+GROUP r255 size 126007 starts 2 trivial 0: r255(R294) r747(R269)
+GROUP r267 size 543566 starts 2 trivial 0: r267(R268) r427(R332)
+GROUP r270 size 199575 starts 1 trivial 0: r270(R290)
+GROUP r275 size 539037 starts 2 trivial 0: r275(R322) r710(R322)
+GROUP r277 size 67245 starts 1 trivial 0: r277(R242)
+GROUP r280 size 610611 starts 2 trivial 0: r280(R252) r435(R252)
+GROUP r289 size 55101 starts 1 trivial 0: r289(R295)
+GROUP r291 size 94008 starts 1 trivial 0: r291(R144)
+GROUP r292 size 82712 starts 1 trivial 0: r292(R232)
+GROUP r296 size 95774 starts 2 trivial 0: r296(R302) r666(R297)
+GROUP r299 size 92043 starts 2 trivial 0: r299(R147) r730(R147)
+GROUP r303 size 115419 starts 2 trivial 0: r303(R133) r425(R103)
+GROUP r304 size 119686 starts 4 trivial 0: r304(R201) r454(R247) r577(R169) r704(R257)
+GROUP r312 size 130489 starts 2 trivial 0: r312(R314) r589(R292)
+GROUP r314 size 37289 starts 1 trivial 0: r314(R282)
+GROUP r331 size 90775 starts 1 trivial 0: r331(R140)
+GROUP r342 size 74193 starts 3 trivial 0: r342(R241) r597(R158) r653(R158)
+GROUP r350 size 96752 starts 1 trivial 0: r350(R224)
+GROUP r358 size 47539 starts 1 trivial 0: r358(R246)
+GROUP r360 size 195341 starts 4 trivial 0: r360(R105) r402(R131) r767(R131) r768(R131)
+GROUP r362 size 303442 starts 1 trivial 0: r362(R152)
+GROUP r369 size 45220 starts 2 trivial 0: r369(R154) r400(R154)
+GROUP r378 size 85111 starts 2 trivial 0: r378(R256) r475(R305)
+GROUP r386 size 514228 starts 2 trivial 0: r386(R323) r436(R323)
+GROUP r388 size 394751 starts 3 trivial 0: r388(R304) r799(R187) r800(R187)
+GROUP r391 size 106770 starts 1 trivial 0: r391(R237)
+GROUP r395 size 61266 starts 1 trivial 0: r395(R113)
+GROUP r406 size 22035 starts 1 trivial 0: r406(R136)
+GROUP r417 size 85923 starts 1 trivial 0: r417(R229)
+GROUP r421 size 458793 starts 1 trivial 0: r421(R334)
+GROUP r429 size 10479 starts 1 trivial 0: r429(R185)
+GROUP r434 size 101585 starts 1 trivial 0: r434(R243)
+GROUP r437 size 23516 starts 1 trivial 0: r437(R148)
+GROUP r458 size 46890 starts 2 trivial 0: r458(R162) r501(R120)
+GROUP r459 size 47457 starts 1 trivial 0: r459(R262)
+GROUP r463 size 117203 starts 2 trivial 0: r463(R301) r773(R313)
+GROUP r464 size 58389 starts 1 trivial 0: r464(R287)
+GROUP r467 size 56864 starts 1 trivial 0: r467(R110)
+GROUP r472 size 62337 starts 2 trivial 0: r472(R188) r786(R331)
+GROUP r474 size 129595 starts 2 trivial 0: r474(R298) r793(R309)
+GROUP r476 size 70285 starts 1 trivial 0: r476(R289)
+GROUP r484 size 44908 starts 1 trivial 0: r484(R159)
+GROUP r486 size 21273 starts 1 trivial 0: r486(R143)
+GROUP r496 size 85776 starts 1 trivial 0: r496(R248)
+GROUP r499 size 42787 starts 2 trivial 0: r499(R149) r792(R153)
+GROUP r510 size 95495 starts 1 trivial 0: r510(R225)
+GROUP r511 size 33912 starts 1 trivial 0: r511(R179)
+GROUP r524 size 10011 starts 1 trivial 0: r524(R137)
+GROUP r525 size 68943 starts 1 trivial 0: r525(R112)
+GROUP r528 size 25135 starts 1 trivial 0: r528(R173)
+GROUP r547 size 68104 starts 1 trivial 0: r547(R219)
+GROUP r549 size 30295 starts 1 trivial 0: r549(R259)
+GROUP r550 size 69670 starts 1 trivial 0: r550(R318)
+GROUP r554 size 80678 starts 1 trivial 0: r554(R161)
+GROUP r556 size 32756 starts 1 trivial 0: r556(R238)
+GROUP r560 size 68425 starts 2 trivial 0: r560(R168) r596(R160)
+GROUP r561 size 100948 starts 1 trivial 0: r561(R228)
+GROUP r571 size 98689 starts 1 trivial 0: r571(R198)
+GROUP r574 size 101982 starts 1 trivial 0: r574(R210)
+GROUP r580 size 56116 starts 1 trivial 0: r580(R280)
+GROUP r585 size 160327 starts 1 trivial 0: r585(R274)
+GROUP r586 size 565005 starts 2 trivial 0: r586(R320) r716(R320)
+GROUP r591 size 418504 starts 3 trivial 0: r591(R285) r635(R285) r789(R285)
+GROUP r609 size 34861 starts 1 trivial 0: r609(R239)
+GROUP r626 size 457947 starts 1 trivial 0: r626(R333)
+GROUP r627 size 483275 starts 1 trivial 0: r627(R329)
+GROUP r639 size 124764 starts 1 trivial 0: r639(R296)
+GROUP r645 size 192533 starts 2 trivial 0: r645(R192) r772(R230)
+GROUP r647 size 133151 starts 2 trivial 0: r647(R265) r700(R307)
+GROUP r660 size 34593 starts 1 trivial 0: r660(R319)
+GROUP r675 size 59467 starts 1 trivial 0: r675(R258)
+GROUP r676 size 126771 starts 1 trivial 0: r676(R286)
+GROUP r686 size 39836 starts 1 trivial 0: r686(R167)
+GROUP r688 size 88678 starts 2 trivial 0: r688(R299) r797(R299)
+GROUP r692 size 58626 starts 1 trivial 0: r692(R218)
+GROUP r695 size 255619 starts 1 trivial 0: r695(R325)
+GROUP r706 size 16505 starts 1 trivial 0: r706(R182)
+GROUP r708 size 47606 starts 1 trivial 0: r708(R170)
+GROUP r714 size 42772 starts 1 trivial 0: r714(R146)
+GROUP r719 size 62920 starts 1 trivial 0: r719(R308)
+GROUP r731 size 21021 starts 1 trivial 0: r731(R151)
+GROUP r734 size 57260 starts 1 trivial 0: r734(R244)
+GROUP r735 size 33138 starts 1 trivial 0: r735(R261)
+GROUP r743 size 225779 starts 1 trivial 0: r743(R330)
+GROUP r744 size 137237 starts 2 trivial 0: r744(R245) r758(R200)
+GROUP r753 size 13050 starts 1 trivial 0: r753(R180)
+GROUP r765 size 27230 starts 1 trivial 0: r765(R266)
+GROUP r766 size 34971 starts 1 trivial 0: r766(R107)
+GROUP r774 size 69253 starts 1 trivial 0: r774(R328)
+GROUP r781 size 86540 starts 1 trivial 0: r781(R209)
+GROUP r804 size 54404 starts 1 trivial 0: r804(R119)
+GROUP r814 size 17828 starts 1 trivial 0: r814(R138)
+GROUP r820 size 51336 starts 1 trivial 0: r820(R284)
+GROUP r824 size 85298 starts 1 trivial 0: r824(R139)
+GROUP r830 size 35748 starts 1 trivial 0: r830(R264)
+GROUP r833 size 24430 starts 1 trivial 0: r833(R150)
+GROUP r836 size 90732 starts 1 trivial 0: r836(R293)
+PRIMCHAIN r020: xxyxYXY|xxYYYXyy xxyxYXY|xxYxyyyXYXY xxyxxyyXY|xxyyyXYYXYxy xxyxyXXYY|xxYYXyxyy xxyxYXy|xxyyXXYxY xxyXY|xyXyxYYxYYXyyy xxyXY|xxxyXXyxYYxYYXyyy xxyXY|xxxxYYXyyy xxxxyyXYYY|xxxxyyxYXYY xxxxyyxYXYY|xxxxyXYYxxxxY xxxxxyXXXyy|xxxxyxyXXXyXY xxxxxyXXXyy|xxxxyXXXyXYXYY xxxxy|xxyxyyyyXYYYYXY
+PRIMCHAIN r023: xxxyxyy|xyyyXYxY xxyxYY|xyXyyyXYYXY xxyxYY|xxyxyxYYYxYXyxY xxyxYY|xxyxxyxYYYxYXyxYxxY xxyxYXy|xyyXyxYY xyxyXY|xxYxyXXyy xxyXY|xxxYXYxyyy xxxyXXYYY|xxxYXyXYYY xxxyXXYYY|xxyXYYYxYYY xxxyXXXYY|xxxyyXXXyXY xxxxyXXyy|xxxyXXXYXY xxxxy|xxyyyXYYY
+PRIMCHAIN r037: xxxyxYY|xxxYxYxy xxxyxYY|xxxyXYXyXyXYY xxxyxYY|xxxyXYXyXYxxxY xxxyXYY|xxyXyxyXYYY xxxyXYY|xxyXyXXY xxyxYXy|xxyyXYY xxyXY|xxYYxYXyy xxxyXXyy|xxyxYXXyy xxxyXXyy|xxyXyyxyy xxyXXYY|xxyyXXyxY xxyXXYY|xxyXXyyyxY xxxxy|xxxyXyyxYY
+PRIMCHAIN r077: xxxyXXy|xyXYYXYY xxyxyXY|xxyyXyXYxYY xxyXYY|xxxyXYxyyxyXYYXYXYY xxyXYY|xxxyXYxyyXXYXYY xxyXYY|xxxyXYxyXXyyXYXYY xxyXYY|xxxyXYxyXXyXXyXYY xxyxYXy|xxxYXYYXyyyxYXy xyxyXY|xxxyXYxyXyXXYYY xxyXY|xxxYxYYYXyxYXyyXy xxyXY|xxxyxxYXYYXyxYXyyy xxyXY|xxyxxYYxYXyxYXyXyyXYxy xxyXY|xxxxyxYYxYXyxYXyXyyXYxy x|xyXYY
+PRIMCHAIN r121: xxxyxYY|xxxYxYXy xxxyxYXY|xxyxYxxYY xxyxYYXXY|xyxYXyyXY xxxyXYYXy|xxyXYxyyxxY xxyxYY|xxyXYxYXy xxyxYY|xxxYXyxxY xxyxYY|xxYxYXy xxyxYY|xyyXYxY xxxy|xyXyXYY
+PRIMCHAIN r153: xxyxyxY|xxYYxyyy xxyxYY|xxYYYxYxyxy xxyxYY|xxxYxyxyxxYYxYY xxyxYY|xxxYxyxyxxYYxxYYxxY xxyxYY|xxxYxyXyyxYYxxYYxxY xxyxyXY|xxyxyXyXyyXyxYYxxYY xxyxyXY|xxyxyXyXyyxyxYxxYY xxyxyXY|xxyxyXyXyxxyxyyxYxxYY xxyXYY|xxxYxYYxYXXYXXYYxxyxy xxyxyxy|xxyxyyyXyXyyxxYYxYYxy
+PRIMCHAIN r253: xxyxyxY|xxYXyyXXY xxyxYY|xxxYxxyXYXYXy xxyxYXY|xxxYxYYXy xxxyXYXYY|xyxYXYYxY xxyxyXy|xxYxyXXyy xxyxyXy|xxyXyyxxYxyyXy xxyxyXy|xxxyXyyxxYxyyXyxyxyXy xxyxYY|xxxYYxYxyXyyxYYXyyxYY xxyxYY|xxxYxYXyXyyXXXyyXYY xxyxYY|xxxYxYXyxyXXyyXYY xxyxYY|xxxYxYXyxyXXYxxyxyXYY xxyxYXY|xxyxYxYxxYYXyxxyXXY xxxxyXYY|xxyXXYXyXyXXyyxYXXY xxxxyXYY|xxyxxyXYYxxYxYxyxYY xxxyxYxyy|xxyxyxYxyyxxYxxYXyy xxyxYxyXy|xxyxxyyxyyxYxyXyxxY xxyxyXy|xxyxyXyyXyxYxyXXyxxY xxyxYY|xxyyXyyxYYYxyXXYxYY xxyxYY|xxyXYxYYxxyyXyyxYYYxY xxyxYY|xxyXYxYYxxyyXyXXYxY xxyxYY|xxyXYxYxxyXYxYYxxyyXY xxyxYY|xxxxxxyXYxYxxyXYxYY xxyxYXY|xxxxxYxxYxxyXYYXY xxyxYY|xxxxYxxxYxxyXYY xxxyxyy|xyXyyxYY xxyxyxY|xxxyyyxYxY xxyxyxY|xxxxxyyyxYxxyxY xxxxxy|xxxxxyyyxYxxyxY
+PRIMCHAIN r261: xxxyXYY|xxYXYxyXy xxxyXYY|xxxyxYXYxyXY xxyxYXy|xyXyyXYYY xyxyXY|xxYxYxyXXYXyyXY xxyXY|xxxyXyyxYXYXYxYYXyxyy xxyXY|xxyXYYYXXYXYxyyxyXXyy xxyXY|xxxxYYxYXyy xxxxyXyyxYY|xxxxyXyyXYxY xxxxyXyyxYY|xxxxyxxxyXyxY xxxxyxYXXXXYY|xxxxyXyyxYXXXXY xxxxxyXXXyy|xxxxxyXXXXYYXYXy xxxxy|xxyxYYYYXyyyyXY
+PRIMCHAIN r273: xxxyXYY|xxYxxYYxy xxyxyXXY|xxyyXXyxY xxyXXYY|xxyXYYXYXY xxxyxYXyy|xxyxYXyXYYxyy xxyxyXY|xxyXyxYYxYXyyXY xxyXYY|xxyxYYxxyXYXYXy xxyXYY|xxyxYYxxyXYXYxyXY xxyXYY|xxyXYXYxyXYxxYxxY xxyxYXy|xxxYYXyxyyyxYXy xxyXY|xxyXYYXYYYxyXYxyyxyyXy xxyXY|xxyXYYXYYYxyXYxyyxyXXyy xxyXY|xxyxYYYXyxYXyyXy xxyXY|xxxxYXYYXyxYXyy xxxy|xxxxyXyyXYxyXYY
+PRIMCHAIN r306: xxyxYXY|xxxYYXyxY xxyxYY|xxxxYxYXXXy xxyxYY|xxxxYYXXyXXXy xxxxyXXXYY|xxxxYXXXYXXyy xxyxYYXXy|xxyyyyXYYY xxyxyyXXY|xxyyXYYXY xxyxxYXY|xxyXXyXYY xxyxYXy|xxyXXyXYY xxyxYXy|xxyXXyyxYXyxYY xxyxYXy|xxyXyyxYXyxYYxy xxyXY|xxyXXYYXYYXyxYXyxyyXy xxyXY|xxyXyxYxYYXYxyXYxyyxy xxyXY|xxYxYYxyXYxyXyyxy xxyxyXYYxY|xxyxyyxYXyxYXYYxY xxyxyXYYxY|xxyxxYxxyyxYXYYxY xxyxxyXYXYY|xxyxxYxxYxYY xxyxyXyxY|xxyXyyxyxxY xxyxxyyXXYY|xxyxxyxyyxxY xxxxy|xxyyXyyxYYxY
+PRIMCHAIN r315: xxxyxYY|xxYXYxyXy xxxyxYY|xxxxYXyxyXYY xxyxYXy|xyyyXyxYYY xxyxYXy|xxyyxYYYxyyXy xxyxYXy|xxxyxxYXYYxyyyy xxyXY|xxyyxyXYYXYYXYYXyXyyXy xxyXY|xxyyXYXYYXYYXyXyyXy xxyXY|xxxyXXXyyxYxYYxYYxyxyy xxyXY|xxxyXyXyxYxYYxYYxyxyy xxyXY|xxxyXyxxYYxYYxyxyy xxyXY|xxyxyXyxxYYxYYxyxyyxY xxyXY|xxyxyXyxYxxYxYYxyxyyxY xxyXY|xxxYxYxxyxYYxYxyyxy xxyXY|xxxyxxYxYYxyxyyxYxxy xxyXY|xxxyxxYxYYxyxyyxYYxxyxy xxyXY|xxyxxYxxYxYxyyxxYxxyy xxyXY|xxxxyxYxxYxYxyyxxYxxyy xxyXY|xxxxyxYxxYxYxyxxyxYxxyy xxyXY|xxxxyxYxYYxxyxYYxyxxxy xxyXY|xxxxyxYYxxYxxyxYYxyxxxy xxyXY|xxxxyxxyyxYxxxxYxxxYxy xxyXY|xxxxxxYxxxxxYxyxxyy xxyXY|xxxxxxxyxxxxxYYYxy xxyXY|xxxxxxxyxxxYxxyxYYYxy xxyXY|xxxxxxxyxxxYxxxxYYxy xxyXY|xxxxxxxyxxxYxxYxxyxYYxy xxyXY|xxxxxxxxxyxxxYYxxYxy xxyXY|xxxxxxxxxxxyxxYYxxYxy xxyXY|xxxxxxxxxxxxxyxYYxxYxy xxyXY|xxxxxxxxxxxxxxxYxyy xxyXY|xxxxxxxxxxxxxxYxyy xxyXY|xxxxxxxxxxxxxYxyy xxyXY|xxxxxxxxxxxyxYYxyXXy xxyXY|xxxxxxxxxyxxYYxyXXXXy xxyXY|xxxxxxxxyxxYYxyXXy xxyXY|xxxxyxxYYxyXXyxxyxY xxyXY|xxyxxYxxyxxYYxyXXy xxyXY|xxyxxYxYYxyyxxY xxyXY|xxxxxYxYYxyy xxxxxyxyXYYY|xxxxxyxyxYXYY xxxxxyxyXYYY|xxxxxyxYYxxxxxY xxxxxyyxYYY|xxxxxyxYYxxxxxY xxxxxyXXXXXYY|xxxxxyyXXXXXyxY xxxxxxyXXXXyy|xxxxxyXXXXXYXY xxxxy|xxyyyyyXYYYYY
+PRIMCHAIN r422: xxyXXYY|xxxyyXyXy xxyXXYY|xxyXyXyxyy xxyXXYY|xyXyxyyyy xxyXy|xyyXyyyyxYYY xxyXy|xxxyXYYxyyyyXyy xxyXy|xyXyyyyxYYXyxY xxyXy|xyxyXYxyyyyXyxY xxyXy|xyxyXYxyyyXY xxyxYXy|xyXyXYxyXYYY xxyxYXy|xxyyXYxyXYY xxyXY|xyXyxYYxYXyxYXyy xxyXY|xxxyXyxYXYxYYXyxYXy xxyXY|xxxyyxYXXYY xxxy|xxxyyXXyxYY
+PRIMCHAIN r431: xxyXXYY|xyyxyyyXy xxxyxYY|xxyXYYxYxy xxxyxYXY|xxYxxYYxy xxyxYXXYY|xxyXXYXyxYY xxyxYXXYY|xxyXYXyxYYYY xxxxxxyXy|xxxxyXYxYXyy xxxxyyy|xxxxxyXXy xxxxyyy|xxxxyxyXXyxxxxyy xxy|xxyyyxYxyyyxYYY
+PRIMCHAIN r444: xxxyXYY|xxYXYxYxy xxxyXYY|xxYxYxyxYY xxyxYY|xyXyXYYXy xxyxYY|xxyyXYYXyxY xxxxyxYXy|xxyxYXyyXYY xxyXY|xyxyXyyyXyxYXYYxYYYY xxyXY|xxyXyyxyyXyxYXYYYXYxYxy xxyXY|xxyXyyxYXYxYxy xxyXY|xxyxyXYYYXXyXYXyXy xxyXY|xxyxyXXyxYYXYxxYxyxY xxyXY|xxxxxyxxyXyyxYXXYxY xxxxxy|xxxxxyyXXXyXXyxYYxxxY
+PRIMCHAIN r451: xxyXXYY|xyxyyXyyy xxyXXYY|xxyXyyyxyXyy xxxxyxYY|xxxyxYXXXYxxyxY xxxxyxYY|xxxYxyXYXXy xxyxYYxyXY|xxxYxyXYXXy xxyxYY|xxxyXXYXyxY xxyxYY|xxxYxxyXYXyxY xxyXYxYXyy|xxYYxyXyxYXyy xxxyy|xxyyXYxyXyxYY xxxyy|xxxxxxyXyxYXyy xxxyy|xxxxxxyXyxYXYYXXXyy xxyXy|xxxxxyXyXXXYxYYXYXy xxxy|xxyxyXYYYYYXyXyyyxY
+PRIMCHAIN r538: xxyxyxY|xxxYYXyXy xxyxYY|xxyXXYXYxyxxY xxyxYY|xxyXYXYxyxxYxxY xxyxYXY|xxYxYxYYxy xxxyxYXYY|xxxYXyxyXYY xxxyXYxYXyy|xxxyxxYxyXyxYXyy xxxyxYY|xyxYYxYXyxYYYxyXyy xxxyxYY|xxxxyXyyXYXYYxYXy xxxyxYY|xxxxyXyyxyxYYxYXXXYY xxxyxYY|xxxxyXyyXYXXXYY xxxyxYY|xxxxyXyyXYXXYYxxxY xxxyxxy|xxxxyxxyXyXXXyXYxYY
+PRIMCHAIN r816: xxyXyXY|xxYXyyyyy xxyXyXY|xyXYxyyyyy xyxyXY|xxxxxYYXyXXXyXY xxyXY|xxxyxyyyyyyxYXYYYYXXY xxyXY|xxxyxyyyyyxYYYYXXY xxyXY|xxyxyyyyyxYYYYXXYXyxY xxyXY|xxxyyyyyxYYYYXXYXy xyxyXY|xxxxYXYYXyyXXXy xxyXY|xxyXyXYYYYXYXYxyxxyy xxyXY|xxxYXYxYXYXyyyXyXy xxyXY|xxxYXYxYXXYxyyyXyXy xxyXY|xxxyXXXyxyXyxxxYXYXYYY xxyXY|xxxyXXXyxyXyxxYxYXYYY xxyXY|xxxyXXyxxyyyxYYYXXYXYXY xxyXY|xxyXXyyyXYYYxxYxYYXy xxyXY|xxxyXXXyxxyyyxYYYXXYXYY xxyXY|xxxyXXXyxxyyyxYYXYYXYY xxyXY|xxxyXyxyyyxYYXYYXYY xxyXY|xxyxYXyXyxyyyxYYXYYXYY xxyXY|xxyxYXyXyxyyyxYYXYYYXXY xxyXY|xyxyXyyyXYYxYYYY xxyXXYY|xxyyyyyxyXYXYY xxyXXYY|xxyxyXYXYYxxyyyXXyy xxyXXYY|xxxyXYXYYxxyyyXXyyyy xxyXXYY|xxyyyXXyyyyxyyxYXYY xxyXXYY|xxyyXYXyyXyyyy xxyXXYY|xxyXYXyyXyyyyyy xxyXXYY|xyXYYXYYYYYYYY xxyXXYY|xxxxxxxxyXXXXXXyXY xxyXXYY|xxxxxxyXXXXYXXyyXXYxy xxyXXYY|xxxxyyXXYXXyyXXYxy xxyXXYY|xxyxxYYXXyXXYYXXyxYYY xxyXXYY|xxyxxyXXYXXyyyXYxxyy xxyXXYY|xxyyxxyyXXyyyXY xxyXXYY|xxyxxyyXXyyyXy xxyXXYY|xxyxxyXXyyyyyXy xxyXXYY|xxyyyyyyyyXy xxxxxxxxyxYY|xxxxxxxxYxyyXYY xxy|xxyXyyyyyyyyXYxYYYYYYYY
+SUMMARY cap 28: 844 starts, 146 groups, 1 trivial groups, 170294540 states, 11080 s

@@ -1,0 +1,323 @@
+{
+"start": [
+"xxyXXYY",
+"xyXyxyyyy"
+],
+"segments": [
+{
+"A": [
+"xxyXXYY",
+"xyXyxyyyy"
+],
+"moves": [],
+"B": [
+"xxyXXYY",
+"xyXyxyyyy"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXXYY",
+"xyXyxyyyy"
+],
+"moves": [
+7,
+7,
+9,
+6,
+11,
+13,
+10,
+13,
+11,
+2,
+6,
+8,
+10,
+12,
+11,
+12,
+10
+],
+"B": [
+"YxxyXyyyyxyX",
+"xyXyxyyyy"
+],
+"phi": {
+"x": "xYYYY",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXy",
+"xyXyyyyxyXYxYYYY"
+],
+"moves": [
+11,
+13,
+10,
+13,
+13,
+8,
+5,
+13,
+9
+],
+"B": [
+"xxyXy",
+"yxyXYxYYYYxyXyyxYXX"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXy",
+"xxyXYYxYXyyyyXyxYXY"
+],
+"moves": [
+7,
+7,
+9,
+6,
+4,
+11,
+7,
+8,
+6,
+6
+],
+"B": [
+"xxyXy",
+"xyXYYxYXyyyyXyxYxy"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXy",
+"xyxyXYYxYXyyyyXyxY"
+],
+"moves": [
+7,
+7,
+9,
+6,
+4,
+11,
+7,
+8,
+6,
+6
+],
+"B": [
+"xxyXy",
+"yxyXYYxYXyyyyXyxxxy"
+],
+"phi": {
+"x": "X",
+"y": "Y"
+}
+},
+{
+"A": [
+"xxyXy",
+"xxxyXyyyyXYxYYXyxyy"
+],
+"moves": [
+11,
+11,
+11,
+13,
+10,
+13,
+13,
+13,
+13,
+7,
+4,
+10,
+12,
+11,
+12,
+6
+],
+"B": [
+"xxyXy",
+"YXyxyyxxxyXyyyyx"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXy",
+"xxxyXyyyyxYXyxyy"
+],
+"moves": [
+11,
+5,
+11,
+11,
+13,
+10,
+13
+],
+"B": [
+"xxyXy",
+"yyyxYXyxyyx"
+],
+"phi": {
+"x": "xYY",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyxYXy",
+"xyXyxYY"
+],
+"moves": [
+11,
+13,
+10,
+7,
+7,
+9,
+7,
+4,
+6,
+8,
+6,
+6
+],
+"B": [
+"xxyxYXy",
+"yxYYxyXYXyxxyx"
+],
+"phi": {
+"x": "xy",
+"y": "YYX"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxyXYYXYYXyXy"
+],
+"moves": [
+11,
+11,
+13,
+10,
+12,
+12,
+10,
+12,
+12,
+10,
+9,
+7,
+8,
+5,
+13,
+10,
+9,
+6,
+8
+],
+"B": [
+"xxyXY",
+"yxxyXYYXYYXXXy"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxxyyxyyxYXXYY"
+],
+"moves": [
+7,
+7,
+4,
+6,
+6
+],
+"B": [
+"xxyXY",
+"xxxyyxyyxYXXYXYxx"
+],
+"phi": {
+"x": "x",
+"y": "yX"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxxxxyXyyXyxYXYY"
+],
+"moves": [
+11,
+11,
+11,
+11,
+11,
+13,
+10,
+13,
+13,
+10,
+2,
+7,
+8,
+8,
+7,
+11,
+12,
+12,
+11,
+12,
+10,
+10,
+10,
+10,
+10
+],
+"B": [
+"xxxxy",
+"xxxxxyXyyXyxYXYY"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+}
+],
+"end": [
+"xxxxy",
+"xxxxxyXyyXyxYXYY"
+],
+"kind": "TRIVIAL",
+"primitive_relator": 0,
+"theta": {
+"x": "xY",
+"y": "yyXyXyX"
+}
+}

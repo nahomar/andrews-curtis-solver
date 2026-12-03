@@ -1,0 +1,56 @@
+name: Aut-quotient certificates
+# Re-checks every certificate of the Aut(F2)-quotient results (paper draft, Theorem 1.3) on a fresh GitHub runner,
+# using the public SAIR verifier at a pinned commit, and regenerates two certificates from scratch.
+on:
+  push:
+    paths: ['proof-track/aut_quotient/**', '.github/workflows/aut-quotient.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  certificates:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: proof-track/aut_quotient
+    env:
+      AC_VERIFIER: ${{ github.workspace }}/.official/competition/tools
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/checkout@v4
+        with:
+          repository: SAIRcompetition/Andrews-Curtis
+          ref: a0fd6e6f52d82c93ccc06ab91d81e8fa3678256e
+          path: .official
+      - name: Coverage of the claims
+        run: python3 -I check_coverage.py
+      - name: Check all 700 segmented certificates
+        run: |
+          find certs -name '*.json' ! -name '*plain.json' | sort > list.txt
+          test "$(wc -l < list.txt)" -eq 700
+          xargs python3 -I check_cert2.py < list.txt > check2.log
+          tail -3 check2.log
+          test "$(grep -c 'all checks passed' check2.log)" -eq 700
+      - name: Check the 2 plain certificates
+        run: python3 -I check_cert.py certs/C6_P1/plain.json certs/trivial/r020_plain.json
+      - name: Replay the plain certificates with the official verify()
+        run: python3 -I official_verify.py certs/C6_P1/plain.json certs/trivial/r020_plain.json
+      - name: Build the search
+        run: g++ -O3 -std=c++17 -pthread -o autbfs autbfs.cpp
+      - name: Regenerate C6 ~ Psi(P1) from scratch
+        run: |
+          echo 'XyyxYYY|YxxyXXX' > p1.txt
+          ./autbfs --start 'xxyxxYY|xyXYYXy' --cap 22 --threads 2 --goals p1.txt > c6.out
+          grep -A100 '^CHAIN' c6.out | grep '|' | sed 's/^ *//' > c6.chain
+          python3 -I certify2.py 'xxyxxYY|xyXYYXy' 'XyyxYYY|YxxyXXX' c6.chain c6.json
+          python3 -I check_cert2.py c6.json
+      - name: Regenerate one trivialisation (r837) from scratch
+        run: |
+          ./autbfs --start 'xxyxyxY|xyyXyxYYY' --cap 20 --threads 2 > r837.out
+          grep -A100 '^CHAIN' r837.out | grep '|' | sed 's/^ *//' > r837.chain
+          python3 -I certify2.py 'xxyxyxY|xyyXyxYYY' TRIVIAL r837.chain r837.json
+          python3 -I check_cert2.py r837.json

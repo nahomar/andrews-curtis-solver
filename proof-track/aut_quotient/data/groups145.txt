@@ -1,0 +1,145 @@
+GROUP AK3 size 1127191 starts 163 trivial 0: AK3 r001 r002 r005 r006 r011 r013 r016 r021 r025 r034 r035 ...
+GROUP P1 size 230262 starts 20 trivial 0: P1 C6 r010 r014 r026 r030 r062 r192 r205 r281 r298 r330 ...
+GROUP P2 size 343948 starts 43 trivial 0: P2 r009 r012 r024 r028 r033 r040 r044 r059 r066 r087 r088 ...
+GROUP C3 size 770312 starts 64 trivial 0: C3 r003 r004 r008 r015 r019 r036 r038 r045 r065 r074 r076 ...
+GROUP C4 size 37898 starts 6 trivial 0: C4 r007 r310 r376 r670 r769
+GROUP r017 size 62907 starts 13 trivial 0: r017 r047 r079 r086 r173 r379 r480 r494 r506 r516 r558 r680 ...
+GROUP r018 size 223025 starts 18 trivial 0: r018 r075 r085 r124 r133 r271 r323 r334 r513 r521 r582 r620 ...
+GROUP r022 size 166116 starts 37 trivial 0: r022 r061 r072 r112 r116 r118 r119 r125 r147 r149 r165 r169 ...
+GROUP r027 size 174148 starts 11 trivial 0: r027 r043 r109 r251 r372 r456 r505 r569 r606 r650 r834
+GROUP r029 size 82593 starts 16 trivial 0: r029 r073 r158 r181 r248 r250 r274 r340 r355 r457 r541 r575 ...
+GROUP r031 size 39660 starts 4 trivial 0: r031 r324 r401 r819
+GROUP r032 size 20355 starts 3 trivial 0: r032 r294 r325
+GROUP r041 size 353291 starts 19 trivial 0: r041 r128 r152 r187 r189 r338 r365 r381 r405 r408 r453 r460 ...
+GROUP r048 size 125942 starts 21 trivial 0: r048 r082 r127 r144 r204 r241 r258 r348 r356 r430 r449 r452 ...
+GROUP r050 size 42192 starts 6 trivial 0: r050 r278 r326 r389 r482 r689
+GROUP r053 size 134990 starts 11 trivial 0: r053 r103 r256 r302 r396 r419 r445 r614 r619 r778 r826
+GROUP r054 size 39368 starts 4 trivial 0: r054 r309 r450 r595
+GROUP r057 size 202408 starts 11 trivial 0: r057 r216 r252 r284 r313 r361 r368 r603 r651 r652 r694
+GROUP r058 size 89939 starts 12 trivial 0: r058 r218 r371 r473 r502 r508 r576 r681 r713 r720 r788 r794
+GROUP r064 size 90805 starts 10 trivial 0: r064 r154 r156 r349 r448 r612 r624 r725 r745 r829
+GROUP r068 size 49462 starts 6 trivial 0: r068 r163 r263 r500 r684 r802
+GROUP r078 size 28315 starts 4 trivial 0: r078 r266 r343 r519
+GROUP r093 size 45264 starts 4 trivial 0: r093 r354 r367 r383
+GROUP r094 size 32195 starts 4 trivial 0: r094 r353 r536 r818
+GROUP r097 size 147672 starts 5 trivial 0: r097 r503 r605 r679 r690
+GROUP r099 size 57239 starts 10 trivial 0: r099 r148 r399 r433 r469 r471 r682 r697 r740 r823
+GROUP r104 size 50226 starts 5 trivial 0: r104 r322 r377 r567 r790
+GROUP r126 size 15704 starts 5 trivial 0: r126 r542 r563 r564 r565
+GROUP r129 size 326543 starts 10 trivial 0: r129 r171 r285 r393 r545 r590 r604 r621 r637 r742
+GROUP r142 size 356194 starts 18 trivial 0: r142 r175 r217 r224 r235 r254 r279 r382 r420 r468 r488 r546 ...
+GROUP r155 size 19395 starts 3 trivial 0: r155 r616 r808
+GROUP r159 size 15930 starts 3 trivial 0: r159 r439 r578
+GROUP r160 size 83348 starts 13 trivial 0: r160 r213 r240 r301 r318 r347 r441 r487 r493 r602 r756 r757 ...
+GROUP r161 size 46499 starts 4 trivial 0: r161 r359 r374 r592
+GROUP r167 size 43469 starts 3 trivial 0: r167 r333 r415
+GROUP r179 size 27625 starts 3 trivial 0: r179 r498 r703
+GROUP r194 size 94107 starts 12 trivial 0: r194 r195 r212 r283 r317 r345 r357 r442 r552 r608 r658 r787
+GROUP r196 size 36476 starts 5 trivial 0: r196 r243 r479 r555 r631
+GROUP r211 size 146070 starts 3 trivial 0: r211 r328 r543
+GROUP r220 size 31389 starts 2 trivial 0: r220 r520
+GROUP r222 size 53081 starts 5 trivial 0: r222 r562 r566 r568 r755
+GROUP r223 size 39403 starts 4 trivial 0: r223 r375 r593 r607
+GROUP r226 size 34849 starts 5 trivial 0: r226 r390 r489 r702 r739
+GROUP r230 size 30323 starts 7 trivial 0: r230 r237 r339 r341 r380 r483 r812
+GROUP r231 size 29792 starts 6 trivial 0: r231 r759 r791 r810 r831 r832
+GROUP r233 size 30633 starts 4 trivial 0: r233 r677 r796 r821
+GROUP r239 size 60299 starts 7 trivial 0: r239 r398 r495 r659 r724 r738 r783
+GROUP r246 size 16411 starts 3 trivial 0: r246 r370 r548
+GROUP r255 size 22725 starts 2 trivial 0: r255 r747
+GROUP r267 size 64078 starts 2 trivial 0: r267 r427
+GROUP r270 size 34822 starts 1 trivial 0: r270
+GROUP r275 size 62406 starts 2 trivial 0: r275 r710
+GROUP r277 size 11887 starts 1 trivial 0: r277
+GROUP r280 size 70342 starts 2 trivial 0: r280 r435
+GROUP r289 size 9800 starts 1 trivial 0: r289
+GROUP r291 size 17837 starts 1 trivial 0: r291
+GROUP r292 size 14367 starts 1 trivial 0: r292
+GROUP r296 size 16783 starts 2 trivial 0: r296 r666
+GROUP r299 size 16611 starts 2 trivial 0: r299 r730
+GROUP r303 size 16933 starts 2 trivial 0: r303 r425
+GROUP r304 size 22885 starts 4 trivial 0: r304 r454 r577 r704
+GROUP r312 size 22716 starts 2 trivial 0: r312 r589
+GROUP r314 size 6458 starts 1 trivial 0: r314
+GROUP r331 size 14869 starts 1 trivial 0: r331
+GROUP r342 size 14141 starts 3 trivial 0: r342 r597 r653
+GROUP r350 size 17046 starts 1 trivial 0: r350
+GROUP r358 size 8325 starts 1 trivial 0: r358
+GROUP r360 size 29127 starts 4 trivial 0: r360 r402 r767 r768
+GROUP r362 size 35641 starts 1 trivial 0: r362
+GROUP r369 size 9173 starts 2 trivial 0: r369 r400
+GROUP r378 size 15699 starts 2 trivial 0: r378 r475
+GROUP r386 size 59654 starts 2 trivial 0: r386 r436
+GROUP r388 size 52619 starts 3 trivial 0: r388 r799 r800
+GROUP r391 size 18975 starts 1 trivial 0: r391
+GROUP r395 size 10906 starts 1 trivial 0: r395
+GROUP r406 size 4038 starts 1 trivial 0: r406
+GROUP r417 size 14845 starts 1 trivial 0: r417
+GROUP r421 size 49498 starts 1 trivial 0: r421
+GROUP r429 size 2086 starts 1 trivial 0: r429
+GROUP r434 size 17564 starts 1 trivial 0: r434
+GROUP r437 size 4859 starts 1 trivial 0: r437
+GROUP r458 size 9699 starts 2 trivial 0: r458 r501
+GROUP r459 size 7353 starts 1 trivial 0: r459
+GROUP r463 size 20687 starts 2 trivial 0: r463 r773
+GROUP r464 size 10392 starts 1 trivial 0: r464
+GROUP r467 size 9871 starts 1 trivial 0: r467
+GROUP r472 size 9462 starts 2 trivial 0: r472 r786
+GROUP r474 size 22831 starts 2 trivial 0: r474 r793
+GROUP r476 size 12580 starts 1 trivial 0: r476
+GROUP r484 size 8324 starts 1 trivial 0: r484
+GROUP r486 size 4375 starts 1 trivial 0: r486
+GROUP r496 size 15384 starts 1 trivial 0: r496
+GROUP r499 size 8781 starts 2 trivial 0: r499 r792
+GROUP r510 size 16655 starts 1 trivial 0: r510
+GROUP r511 size 6779 starts 1 trivial 0: r511
+GROUP r524 size 1749 starts 1 trivial 0: r524
+GROUP r525 size 12190 starts 1 trivial 0: r525
+GROUP r528 size 5178 starts 1 trivial 0: r528
+GROUP r547 size 11980 starts 1 trivial 0: r547
+GROUP r549 size 6310 starts 1 trivial 0: r549
+GROUP r550 size 8801 starts 1 trivial 0: r550
+GROUP r554 size 13984 starts 1 trivial 0: r554
+GROUP r556 size 6001 starts 1 trivial 0: r556
+GROUP r560 size 13390 starts 2 trivial 0: r560 r596
+GROUP r561 size 17989 starts 1 trivial 0: r561
+GROUP r571 size 17867 starts 1 trivial 0: r571
+GROUP r574 size 17823 starts 1 trivial 0: r574
+GROUP r580 size 6992 starts 1 trivial 0: r580
+GROUP r585 size 28660 starts 1 trivial 0: r585
+GROUP r586 size 61507 starts 2 trivial 0: r586 r716
+GROUP r591 size 51423 starts 3 trivial 0: r591 r635 r789
+GROUP r609 size 6171 starts 1 trivial 0: r609
+GROUP r626 size 49220 starts 1 trivial 0: r626
+GROUP r627 size 53529 starts 1 trivial 0: r627
+GROUP r639 size 21548 starts 1 trivial 0: r639
+GROUP r645 size 34701 starts 2 trivial 0: r645 r772
+GROUP r647 size 23965 starts 2 trivial 0: r647 r700
+GROUP r660 size 4393 starts 1 trivial 0: r660
+GROUP r675 size 10748 starts 1 trivial 0: r675
+GROUP r676 size 22875 starts 1 trivial 0: r676
+GROUP r686 size 7935 starts 1 trivial 0: r686
+GROUP r688 size 16235 starts 2 trivial 0: r688 r797
+GROUP r692 size 10173 starts 1 trivial 0: r692
+GROUP r695 size 29155 starts 1 trivial 0: r695
+GROUP r706 size 3447 starts 1 trivial 0: r706
+GROUP r708 size 9640 starts 1 trivial 0: r708
+GROUP r714 size 8949 starts 1 trivial 0: r714
+GROUP r719 size 11025 starts 1 trivial 0: r719
+GROUP r731 size 4208 starts 1 trivial 0: r731
+GROUP r734 size 10145 starts 1 trivial 0: r734
+GROUP r735 size 6520 starts 1 trivial 0: r735
+GROUP r743 size 24973 starts 1 trivial 0: r743
+GROUP r744 size 24244 starts 2 trivial 0: r744 r758
+GROUP r753 size 2588 starts 1 trivial 0: r753
+GROUP r765 size 5446 starts 1 trivial 0: r765
+GROUP r766 size 5007 starts 1 trivial 0: r766
+GROUP r774 size 8959 starts 1 trivial 0: r774
+GROUP r781 size 15001 starts 1 trivial 0: r781
+GROUP r804 size 10872 starts 1 trivial 0: r804
+GROUP r814 size 2925 starts 1 trivial 0: r814
+GROUP r820 size 6243 starts 1 trivial 0: r820
+GROUP r824 size 13718 starts 1 trivial 0: r824
+GROUP r830 size 7249 starts 1 trivial 0: r830
+GROUP r833 size 4851 starts 1 trivial 0: r833
+GROUP r836 size 16378 starts 1 trivial 0: r836

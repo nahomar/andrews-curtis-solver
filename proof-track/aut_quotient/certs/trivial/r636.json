@@ -1,0 +1,325 @@
+{
+"start": [
+"xxyXyXY",
+"xxYXYYYYY"
+],
+"segments": [
+{
+"A": [
+"xxyXyXY",
+"xxYXYYYYY"
+],
+"moves": [],
+"B": [
+"xxyXyXY",
+"xxYXYYYYY"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXyXY",
+"xxYXYYYYY"
+],
+"moves": [
+7,
+11,
+11,
+12,
+10,
+2,
+7,
+9,
+6,
+11,
+13,
+10,
+10
+],
+"B": [
+"yXYxYYYYYx",
+"xxYXYYYYY"
+],
+"phi": {
+"x": "xyyyyy",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXY",
+"xyXYYYYYXyyyyy"
+],
+"moves": [
+9,
+7,
+5,
+6,
+8
+],
+"B": [
+"xxyXY",
+"xyXYYYYYXyyyyXXyx"
+],
+"phi": {
+"x": "X",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxyXXyxYYYYYxyyyy"
+],
+"moves": [
+7,
+7,
+9,
+6,
+4,
+11,
+7,
+8,
+6,
+6
+],
+"B": [
+"xxyXY",
+"xyXXyxYYYYYxyyyxxy"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxyxyXXyxYYYYYxyyy"
+],
+"moves": [
+11,
+11,
+4,
+13,
+11
+],
+"B": [
+"xxyXY",
+"yXXyxYYYYYxyyyxxxxy"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxxxyyXXyxYYYYYxyyy"
+],
+"moves": [
+11,
+11,
+11,
+11,
+13,
+13,
+7,
+7,
+4,
+10,
+10,
+13,
+11,
+12,
+12,
+12,
+6,
+6
+],
+"B": [
+"xxyXY",
+"YYxyyyxxxx"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxyXY",
+"xxxxYYxyyy"
+],
+"moves": [
+12,
+12,
+12,
+10,
+3,
+7,
+11,
+13,
+13,
+13
+],
+"B": [
+"xyXyXXXXYYY",
+"xxxxYYxyyy"
+],
+"phi": {
+"x": "x",
+"y": "Y"
+}
+},
+{
+"A": [
+"xxxxyyxYYY",
+"xxxxyxyXYYY"
+],
+"moves": [
+11,
+11,
+11,
+11,
+13,
+11,
+7,
+7,
+7,
+7,
+9,
+9,
+7,
+8,
+4,
+13,
+10,
+12,
+12,
+9,
+6,
+8,
+8,
+6,
+6,
+6,
+6
+],
+"B": [
+"xxxxyyxYYY",
+"YxxxxyxYYxxxx"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+},
+{
+"A": [
+"xxxxyyxYYY",
+"xxxxyxYYxxxxY"
+],
+"moves": [
+7,
+7,
+7,
+7,
+9,
+13,
+10,
+10,
+10,
+10,
+13,
+13,
+10,
+12,
+3,
+9,
+7,
+8,
+8,
+13,
+11,
+12,
+12,
+11,
+11,
+11,
+11,
+12
+],
+"B": [
+"YxxxxyXXXXyXXXX",
+"xxxxyxYYxxxxY"
+],
+"phi": {
+"x": "X",
+"y": "yXXXX"
+}
+},
+{
+"A": [
+"xxxxyXXXXYY",
+"xxxxyyXXXXyxY"
+],
+"moves": [
+5,
+11,
+11,
+11,
+11,
+13
+],
+"B": [
+"xxxxyXXXXYY",
+"yXXXXyxyxxxx"
+],
+"phi": {
+"x": "x",
+"y": "YX"
+}
+},
+{
+"A": [
+"xxxxxyXXXyy",
+"xxxxyXXXXYXY"
+],
+"moves": [
+7,
+3,
+7,
+7,
+7,
+7,
+9,
+6,
+6,
+6
+],
+"B": [
+"yyxyxyx",
+"xxxxyXXXXYXY"
+],
+"phi": {
+"x": "y",
+"y": "XY"
+}
+}
+],
+"end": [
+"xxxxy",
+"xxyyyyXYYYY"
+],
+"kind": "TRIVIAL",
+"primitive_relator": 0,
+"theta": {
+"x": "xY",
+"y": "yyXyXyX"
+}
+}

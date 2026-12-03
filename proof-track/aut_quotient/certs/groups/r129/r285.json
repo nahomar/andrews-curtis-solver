@@ -1,0 +1,36 @@
+{
+"start": [
+"xxyXYXy",
+"xyXyxYYY"
+],
+"segments": [
+{
+"A": [
+"xxyXYXy",
+"xyXyxYYY"
+],
+"moves": [],
+"B": [
+"xxyXYXy",
+"xyXyxYYY"
+],
+"phi": {
+"x": "x",
+"y": "y"
+}
+}
+],
+"end": [
+"xxyXYXy",
+"xyXyxYYY"
+],
+"kind": "EQUIV",
+"target": [
+"xxyXYXy",
+"xxYXyXyXY"
+],
+"psi_target": {
+"x": "y",
+"y": "Xy"
+}
+}
