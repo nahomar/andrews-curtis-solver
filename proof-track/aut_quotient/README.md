@@ -65,5 +65,5 @@ from the classification; `data/residual_classes16.txt` and `data/seeds.txt` are 
 output (`../proof_direction/check.py --resmap`), and `check_coverage.py` checks that `starts16.txt` agrees with them.
 `data/lab26.txt` and `data/lab28.txt` are the label-mode runs at caps 26 and 28; they give
 the same partition. `data/lab5_30.txt` is the cap-30 label run on the five remaining seeds. The cap-32 runs are in
-`data/c4_cap32.log` (C4), `data/lab3_32.txt` (label run on P1, P2, C4) and `data/c3_cap32.log` (C3). No trivialisation
+`data/c4_cap32.log` (C4), `data/lab3_32.txt` (label run on P1, P2, C4), `data/c3_cap32.log` (C3) and `data/ak3_cap32.log` (AK3). No trivialisation
 was found.
