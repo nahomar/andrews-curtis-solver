@@ -1,0 +1,19 @@
+CHAIN 18
+XXXyyyy|XYXyxy
+XXyyyXYxy|XYXyxy
+XYXyxy|XYYxyXyyy
+XYYxyXyyy|XYxYxyXyy
+XYxYXyxYxy|XYxYxyXyy
+XXyxYxYxY|XYxYxyXyy
+XYxYXyxyXy|XYxYxyXyy
+XXyxyXYxY|XYxYxyXyy
+XXXyxYxY|XXyxyXYxY
+XXXyxYxY|XXYxyxy
+XXYxyxy|XXyxYXYxy
+XXYxyxy|XYYXyyxY
+XYYXyyxY|XYxYXyy
+XYYXyyxY|XYYYxyyyy
+XYYYxyyyy|XYYxYxyyyyy
+XYYxYxyyyyy|XYxYXy
+XYYYYXyXyxY|XYxYXy
+XXXYYYY|XYxYXy

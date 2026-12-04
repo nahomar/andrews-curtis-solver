@@ -1,0 +1,9 @@
+CHAIN 8
+XXXyyyy|XYXyxy
+XXyyyXYxy|XYXyxy
+XYXyxy|XYYxyXyyy
+XYXyxy|XYxYxyXyy
+XXyxYxYXy|XYXyxy
+XXXyxxYXy|XYXyxy
+XXXXyxyxYXy|XYXyxy
+XXXXyyy|XYXyxy

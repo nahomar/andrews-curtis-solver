@@ -1,0 +1,12 @@
+CHAIN 11
+XXXyyyy|XYXyxy
+XXyyyXYxy|XYXyxy
+XXyxYYxxY|XYXyxy
+XXXyxYxxY|XYXyxy
+XXXXyxxxY|XXXyxYxxY
+XXXXyxxxY|XXYxxYxy
+XXXXyxxxY|XXYxyxY
+XXXyxYxY|XXYxyxY
+XXYxyxY|XXyxYXYxY
+XXYxyxY|XYXYxYXyxY
+XXYxyxY|XXyxyxyxy

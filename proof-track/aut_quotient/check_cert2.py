@@ -1,8 +1,9 @@
 """Independent checker for segmented certificates (certify2.py); shares no code with the generator.
 For each segment: the official ac-r2-v1 apply_move replays `moves` from A to exactly B; phi is an automorphism of F2
 (Nielsen reduction to a basis of letters); phi(B) equals the next segment's A (or `end`) up to cyclic permutation and
-inversion of each relator and the order of relators. TRIVIAL: theta is an automorphism and theta(end[j]) is
-cyclically x or x^-1. EQUIV: psi_target is an automorphism and psi_target(target) equals `end` up to the same.
+inversion of each relator and the order of relators. TRIVIAL: theta is an automorphism, theta(end[j]) is
+cyclically x or x^-1, and the other relator under theta has y-exponent sum +-1, so that deleting its x's leaves y^+-1
+(this also forces the exponent-sum matrix of the start to have determinant +-1, i.e. trivial abelianisation). EQUIV: psi_target is an automorphism and psi_target(target) equals `end` up to the same.
 usage: python3 -I check_cert2.py cert.json [...]"""
 import sys, os, json
 sys.path.insert(0, os.environ.get('AC_VERIFIER', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools')))  # SAIR verifier tools dir
@@ -30,6 +31,8 @@ def subst(img, w):
     out = []
     for c in w: out += list(img[abs(c)] if c > 0 else iv(img[abs(c)]))
     return red(out)
+def expsum(w, g): return sum(1 if c == g else -1 if c == -g else 0 for c in w)
+def det(P): return expsum(P[0], 1) * expsum(P[1], 2) - expsum(P[1], 1) * expsum(P[0], 2)
 def aut(d):
     img = {1: W(d['x']), 2: W(d['y'])}
     a, b = img[1], img[2]
@@ -64,6 +67,9 @@ def check(f):
         th = aut(c['theta'])
         r = cred(subst(th, end[c['primitive_relator']]))
         assert r in ((1,), (-1,)), 'theta(relator) is not x^{+-1}'
+        k = expsum(subst(th, end[1 - c['primitive_relator']]), 2)
+        assert k in (1, -1), 'theta(other relator) has y-exponent sum %d: <x,y | x, y^k> is not trivial' % k
+        assert abs(det(tuple(W(r) for r in c['start']))) == 1, 'start does not have trivial abelianisation'
         concl = 'AC-trivial'
     else:
         ps = aut(c['psi_target'])

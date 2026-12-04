@@ -35,10 +35,12 @@ jobs:
           xargs python3 -I check_cert2.py < list.txt > check2.log
           tail -3 check2.log
           test "$(grep -c 'all checks passed' check2.log)" -eq 700
-      - name: Check the 2 plain certificates
-        run: python3 -I check_cert.py certs/C6_P1/plain.json certs/trivial/r020_plain.json
+      - name: The checker rejects a certificate for a nontrivial group (<x,y | x, y^3>)
+        run: "! python3 -I check_cert2.py tests/bad_z3.json"
+      - name: Check the 6 plain certificates
+        run: python3 -I check_cert.py certs/C6_P1/plain.json certs/trivial/r020_plain.json certs/groups/AK3/r654_plain.json certs/ak3_generators/ak3_swap_plain.json certs/ak3_generators/ak3_yinv_plain.json certs/ak3_generators/ak3_tr_plain.json
       - name: Replay the plain certificates with the official verify()
-        run: python3 -I official_verify.py certs/C6_P1/plain.json certs/trivial/r020_plain.json
+        run: python3 -I official_verify.py certs/C6_P1/plain.json certs/trivial/r020_plain.json certs/groups/AK3/r654_plain.json certs/ak3_generators/ak3_swap_plain.json certs/ak3_generators/ak3_yinv_plain.json certs/ak3_generators/ak3_tr_plain.json
       - name: Build the search
         run: g++ -O3 -std=c++17 -pthread -o autbfs autbfs.cpp
       - name: Regenerate C6 ~ Psi(P1) from scratch
@@ -54,3 +56,17 @@ jobs:
           grep -A100 '^CHAIN' r837.out | grep '|' | sed 's/^ *//' > r837.chain
           python3 -I certify2.py 'xxyxyxY|xyyXyxYYY' TRIVIAL r837.chain r837.json
           python3 -I check_cert2.py r837.json
+      - name: Regenerate r654 -> AK(3) (plain, no automorphism lemma) from scratch
+        run: |
+          cd ak3
+          g++ -O2 -std=c++17 -o plainbfs plainbfs.cpp
+          echo 'yyyXXXX|yxyXYX' > g_swap.txt && ./plainbfs 'xxxYYYY|xyxYXY' g_swap.txt 18 > out_swap.txt
+          echo 'xxxyyyy|xYxyXy' > g_yinv.txt && ./plainbfs 'xxxYYYY|xyxYXY' g_yinv.txt 20 > out_yinv.txt
+          echo 'xxYXYXYXY|xyxYXXY' > g_tr.txt && ./plainbfs 'xxxYYYY|xyxYXY' g_tr.txt 18 > out_tr.txt
+          echo 'xxxYYYY|xyxYXY' > ak3.txt
+          ../autbfs --start 'xxyxyXY|xxxyyyxxY' --cap 26 --threads 2 --goals ak3.txt > r654.out
+          grep -A100 '^CHAIN' r654.out | grep '|' | sed 's/^ *//' > r654.chain
+          python3 -I ../certify.py 'xxyxyXY|xxxyyyxxY' 'xxxYYYY|xyxYXY' r654.chain r654_to_psiak3.json
+          python3 -I ak3path.py .. r654_new.json
+          python3 -I ../check_cert.py r654_new.json ak3_swap_plain.json ak3_yinv_plain.json ak3_tr_plain.json
+          python3 -I ../official_verify.py r654_new.json ak3_swap_plain.json ak3_yinv_plain.json ak3_tr_plain.json

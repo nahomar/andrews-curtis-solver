@@ -1,0 +1,3 @@
+{"start": ["x", "yyy"], "kind": "TRIVIAL", "primitive_relator": 0,
+ "segments": [{"A": ["x", "yyy"], "moves": [], "B": ["x", "yyy"], "phi": {"x": "x", "y": "y"}}],
+ "end": ["x", "yyy"], "theta": {"x": "x", "y": "y"}}

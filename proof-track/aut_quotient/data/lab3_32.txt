@@ -1,0 +1,8 @@
+[0/3] states 106856257, 10677 s
+START P1 XyyxYYY|YxxyXXX P1 group P1 trivial 0
+START P2 XyyxYYY|XyxxyXX P2 group P2 trivial 0
+START C4 xxxxyXy|xyyyxYY C4 group C4 trivial 0
+GROUP P1 size 106856257 starts 1 trivial 0: P1(P1)
+GROUP P2 size 97532319 starts 1 trivial 0: P2(P2)
+GROUP C4 size 11683991 starts 1 trivial 0: C4(C4)
+SUMMARY cap 32: 3 starts, 3 groups, 0 trivial groups, 216072567 states, 20260 s
